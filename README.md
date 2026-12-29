@@ -2,6 +2,8 @@
 
 Illinois lost about 17% of its hired farm workers between 2012 and 2022. This project follows county-to-county moves to see whether the counties that lost the most farm jobs also lost residents, and where those residents went. It combines USDA, IRS and Department of Labor records for all 102 counties in a SQLite database and answers each question with a SQL query.
 
+**[Read the full report (PDF)](report/Final_Report.pdf)**
+
 ![Map of farm-job loss and the largest moves out of the 15 counties that lost the most farm jobs](figures/fig08_flow_job_loss.png)
 
 ## What I found
@@ -63,4 +65,8 @@ To rerun the original pandas analysis and maps, run `pip install -r requirements
 - **H-2A numbers are approved requests,** not workers who arrived.
 - **For 21 very small county-years, the IRS total leaves out out-of-state moves.** The published value is kept. Correcting it does not change which counties lost residents.
 
-This project began as a final report for a transportation and urban mobility course at the University of Chicago. The neighboring-county list was rebuilt here from Census boundaries, so a few shares differ slightly from that report: 23.2% instead of 24.1% for the highest farmland quartile, for example. The conclusions are the same.
+## About the report
+
+The [report](report/Final_Report.pdf) was written for a transportation and urban mobility course at the University of Chicago. This is a corrected copy. The list of neighboring counties was rebuilt from Census boundaries, which changed a few shares in Section 4.4 and the conclusion, along with Figures 2, 3 and A3. The largest change was from 51.5% to 49.6%, and the conclusions are the same.
+
+The report's farmland quartiles cover the 100 counties with farm-job data in both 2012 and 2022. Query 06 covers all 102, so its lowest quartile reads 1.2% instead of 1.1%.
