@@ -1,0 +1,4 @@
+comparison,counties,pearson_r
+H-2A workers 2022 vs farmland share,100,0.31
+job change % vs net migration %,100,-0.08
+H-2A change vs net migration %,100,-0.02

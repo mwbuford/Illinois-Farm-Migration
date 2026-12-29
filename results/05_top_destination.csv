@@ -1,0 +1,16 @@
+origin,origin_type,top_destination,state,dest_type,households,pct_of_named_moves
+Lake County,metro,Cook County,IL,IL metro,42054,35.5
+Will County,metro,Cook County,IL,IL metro,40735,33.8
+Kane County,metro,Cook County,IL,IL metro,23656,25.3
+Madison County,metro,St. Clair County,IL,IL metro,8327,28.9
+Champaign County,metro,Cook County,IL,IL metro,5249,18.4
+DeKalb County,metro,Kane County,IL,IL metro,3672,21.1
+Henry County,metro,Rock Island County,IL,IL metro,2679,49.8
+Kankakee County,metro,Cook County,IL,IL metro,2497,27.5
+LaSalle County,nonmetro,Bureau County,IL,"IL rural, neighboring",1932,16.0
+Bureau County,nonmetro,LaSalle County,IL,"IL rural, neighboring",1670,55.0
+Fayette County,nonmetro,Effingham County,IL,"IL rural, neighboring",605,39.4
+Moultrie County,nonmetro,Macon County,IL,IL metro,492,29.1
+Union County,nonmetro,Jackson County,IL,"IL rural, neighboring",447,43.2
+Pike County,nonmetro,Adams County,IL,"IL rural, neighboring",420,63.3
+Wayne County,nonmetro,Jefferson County,IL,"IL rural, neighboring",353,41.0

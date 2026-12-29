@@ -1,0 +1,6 @@
+origins,counties,households,il_metro_pct,il_rural_neighboring_pct,il_rural_other_pct,out_of_state_metro_pct,out_of_state_rural_pct
+Top 15 job-loss counties,15,442124,64.9,4.4,1.3,28.8,0.6
+  of which metro,8,421265,65.8,2.1,1.4,30.1,0.6
+  of which nonmetro,7,20859,46.2,50.3,0.7,2.4,0.5
+Other counties,87,1413230,49.0,6.1,1.2,42.4,1.3
+Top 15 farmland counties,15,114951,55.4,20.0,2.4,20.0,2.3

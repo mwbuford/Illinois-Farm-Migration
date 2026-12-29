@@ -1,0 +1,2834 @@
+y1_statefips,y1_countyfips,y2_statefips,y2_countyfips,y2_state,y2_countyname,n1,n2,agi
+17,001,96,000,IL,Adams County Total Migration-US and Foreign,1214,2248,81227
+17,001,97,000,IL,Adams County Total Migration-US,1214,2248,81227
+17,001,97,001,IL,Adams County Total Migration-Same State,341,573,15766
+17,001,97,003,IL,Adams County Total Migration-Different State,873,1675,65461
+17,001,17,001,IL,Adams County Non-migrants,25395,53715,1789683
+17,001,29,127,MO,Marion County,118,242,6069
+17,001,29,111,MO,Lewis County,90,175,4517
+17,001,17,067,IL,Hancock County,50,88,2321
+17,001,17,149,IL,Pike County,40,65,1185
+17,001,17,167,IL,Sangamon County,32,55,1002
+17,001,29,189,MO,St. Louis County,28,49,3343
+17,001,17,031,IL,Cook County,23,30,877
+17,001,17,009,IL,Brown County,20,41,663
+17,001,29,510,MO,St. Louis city,20,24,769
+17,001,58,000,SS,Other flows - Same State,176,296,7536
+17,001,59,000,DS,Other flows - Different State,617,1185,50762
+17,001,59,001,DS,Other flows - Northeast,32,45,2591
+17,001,59,003,DS,Other flows - Midwest,285,528,15720
+17,001,59,005,DS,Other flows - South,210,409,24582
+17,001,59,007,DS,Other flows - West,90,203,7868
+17,001,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,003,96,000,IL,Alexander County Total Migration-US and Foreign,165,351,5856
+17,003,97,000,IL,Alexander County Total Migration-US,165,351,5856
+17,003,97,001,IL,Alexander County Total Migration-Same State,55,126,2163
+17,003,97,003,IL,Alexander County Total Migration-Different State,110,225,3693
+17,003,17,003,IL,Alexander County Non-migrants,1769,3705,80956
+17,003,29,031,MO,Cape Girardeau County,49,106,1621
+17,003,58,000,SS,Other flows - Same State,55,126,2163
+17,003,59,000,DS,Other flows - Different State,61,119,2071
+17,003,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,003,59,003,DS,Other flows - Midwest,33,57,890
+17,003,59,005,DS,Other flows - South,28,62,1181
+17,003,59,007,DS,Other flows - West,-1,-1,-1
+17,005,96,000,IL,Bond County Total Migration-US and Foreign,351,664,17072
+17,005,97,000,IL,Bond County Total Migration-US,351,664,17072
+17,005,97,001,IL,Bond County Total Migration-Same State,244,471,11156
+17,005,97,003,IL,Bond County Total Migration-Different State,107,193,5916
+17,005,17,005,IL,Bond County Non-migrants,5415,11577,344063
+17,005,17,119,IL,Madison County,81,146,4521
+17,005,17,051,IL,Fayette County,36,58,1024
+17,005,17,027,IL,Clinton County,34,70,1209
+17,005,17,135,IL,Montgomery County,33,73,1986
+17,005,58,000,SS,Other flows - Same State,60,124,2415
+17,005,59,000,DS,Other flows - Different State,107,193,5916
+17,005,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,005,59,003,DS,Other flows - Midwest,65,124,3659
+17,005,59,005,DS,Other flows - South,42,69,2258
+17,005,59,007,DS,Other flows - West,-1,-1,-1
+17,007,96,000,IL,Boone County Total Migration-US and Foreign,1701,3264,104784
+17,007,97,000,IL,Boone County Total Migration-US,1701,3264,104784
+17,007,97,001,IL,Boone County Total Migration-Same State,1130,2125,60110
+17,007,97,003,IL,Boone County Total Migration-Different State,571,1139,44674
+17,007,17,007,IL,Boone County Non-migrants,19438,45061,1552775
+17,007,17,201,IL,Winnebago County,684,1312,36585
+17,007,17,031,IL,Cook County,106,172,5744
+17,007,17,111,IL,McHenry County,89,171,4733
+17,007,17,089,IL,Kane County,72,141,3117
+17,007,55,105,WI,Rock County,46,80,2407
+17,007,17,037,IL,DeKalb County,41,77,2382
+17,007,17,141,IL,Ogle County,31,65,1879
+17,007,17,043,IL,DuPage County,30,51,1052
+17,007,04,013,AZ,Maricopa County,20,43,1981
+17,007,58,000,SS,Other flows - Same State,77,136,4618
+17,007,59,000,DS,Other flows - Different State,505,1016,40286
+17,007,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,007,59,003,DS,Other flows - Midwest,201,384,14745
+17,007,59,005,DS,Other flows - South,237,494,20521
+17,007,59,007,DS,Other flows - West,67,138,5019
+17,007,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,009,96,000,IL,Brown County Total Migration-US and Foreign,93,153,4535
+17,009,97,000,IL,Brown County Total Migration-US,93,153,4535
+17,009,97,001,IL,Brown County Total Migration-Same State,93,153,4535
+17,009,17,009,IL,Brown County Non-migrants,1823,3878,113580
+17,009,17,001,IL,Adams County,27,37,1517
+17,009,58,000,SS,Other flows - Same State,66,116,3018
+17,009,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,009,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,009,59,005,DS,Other flows - South,-1,-1,-1
+17,009,59,007,DS,Other flows - West,-1,-1,-1
+17,011,96,000,IL,Bureau County Total Migration-US and Foreign,803,1480,38016
+17,011,97,000,IL,Bureau County Total Migration-US,803,1480,38016
+17,011,97,001,IL,Bureau County Total Migration-Same State,559,1014,23076
+17,011,97,003,IL,Bureau County Total Migration-Different State,244,466,14940
+17,011,17,011,IL,Bureau County Non-migrants,13166,27274,828577
+17,011,17,099,IL,LaSalle County,201,344,8033
+17,011,17,073,IL,Henry County,45,98,1628
+17,011,17,155,IL,Putnam County,39,71,1824
+17,011,17,143,IL,Peoria County,30,49,1218
+17,011,17,195,IL,Whiteside County,25,70,867
+17,011,17,103,IL,Lee County,24,32,1109
+17,011,17,123,IL,Marshall County,22,41,949
+17,011,58,000,SS,Other flows - Same State,173,309,7448
+17,011,59,000,DS,Other flows - Different State,244,466,14940
+17,011,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,011,59,003,DS,Other flows - Midwest,98,185,5917
+17,011,59,005,DS,Other flows - South,92,191,5384
+17,011,59,007,DS,Other flows - West,54,90,3640
+17,011,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,013,96,000,IL,Calhoun County Total Migration-US and Foreign,68,120,2920
+17,013,97,000,IL,Calhoun County Total Migration-US,68,120,2920
+17,013,97,001,IL,Calhoun County Total Migration-Same State,68,120,2920
+17,013,17,013,IL,Calhoun County Non-migrants,1694,3813,116461
+17,013,58,000,SS,Other flows - Same State,68,120,2920
+17,013,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,013,59,005,DS,Other flows - South,-1,-1,-1
+17,015,96,000,IL,Carroll County Total Migration-US and Foreign,383,715,19187
+17,015,97,000,IL,Carroll County Total Migration-US,383,715,19187
+17,015,97,001,IL,Carroll County Total Migration-Same State,230,417,10657
+17,015,97,003,IL,Carroll County Total Migration-Different State,153,298,8530
+17,015,17,015,IL,Carroll County Non-migrants,5904,12069,374057
+17,015,17,195,IL,Whiteside County,64,123,2746
+17,015,17,177,IL,Stephenson County,38,63,1388
+17,015,19,045,IA,Clinton County,38,69,1689
+17,015,17,141,IL,Ogle County,22,42,1092
+17,015,17,085,IL,Jo Daviess County,20,47,625
+17,015,58,000,SS,Other flows - Same State,86,142,4806
+17,015,59,000,DS,Other flows - Different State,115,229,6841
+17,015,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,015,59,003,DS,Other flows - Midwest,68,123,3378
+17,015,59,005,DS,Other flows - South,47,106,3463
+17,015,59,007,DS,Other flows - West,-1,-1,-1
+17,015,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,017,96,000,IL,Cass County Total Migration-US and Foreign,409,808,16618
+17,017,97,000,IL,Cass County Total Migration-US,409,808,16618
+17,017,97,001,IL,Cass County Total Migration-Same State,266,500,11298
+17,017,97,003,IL,Cass County Total Migration-Different State,143,308,5320
+17,017,17,017,IL,Cass County Non-migrants,4805,10541,275512
+17,017,17,137,IL,Morgan County,69,119,2699
+17,017,17,167,IL,Sangamon County,48,85,2722
+17,017,17,169,IL,Schuyler County,37,105,1342
+17,017,58,000,SS,Other flows - Same State,112,191,4535
+17,017,59,000,DS,Other flows - Different State,143,308,5320
+17,017,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,017,59,003,DS,Other flows - Midwest,91,178,3368
+17,017,59,005,DS,Other flows - South,52,130,1952
+17,017,59,007,DS,Other flows - West,-1,-1,-1
+17,017,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,019,96,000,IL,Champaign County Total Migration-US and Foreign,5868,9661,343837
+17,019,97,000,IL,Champaign County Total Migration-US,5868,9661,343837
+17,019,97,001,IL,Champaign County Total Migration-Same State,2381,4018,119062
+17,019,97,003,IL,Champaign County Total Migration-Different State,3487,5643,224776
+17,019,17,019,IL,Champaign County Non-migrants,67508,137535,5351340
+17,019,17,031,IL,Cook County,602,848,25115
+17,019,17,183,IL,Vermilion County,233,471,11047
+17,019,17,147,IL,Piatt County,215,426,16444
+17,019,06,085,CA,Santa Clara County,162,184,12372
+17,019,17,113,IL,McLean County,157,281,7652
+17,019,17,053,IL,Ford County,117,233,5264
+17,019,17,041,IL,Douglas County,110,197,5178
+17,019,53,033,WA,King County,100,114,7207
+17,019,17,043,IL,DuPage County,93,133,4315
+17,019,17,115,IL,Macon County,72,130,4131
+17,019,06,037,CA,Los Angeles County,70,83,2674
+17,019,04,013,AZ,Maricopa County,62,123,5760
+17,019,17,167,IL,Sangamon County,62,115,3000
+17,019,17,197,IL,Will County,57,99,3021
+17,019,17,029,IL,Coles County,56,89,2269
+17,019,18,097,IN,Marion County,54,103,3006
+17,019,17,143,IL,Peoria County,53,86,2954
+17,019,06,001,CA,Alameda County,52,63,2910
+17,019,25,017,MA,Middlesex County,47,67,2436
+17,019,29,189,MO,St. Louis County,47,73,3176
+17,019,17,097,IL,Lake County,45,66,2144
+17,019,48,201,TX,Harris County,45,71,2172
+17,019,06,073,CA,San Diego County,41,63,3155
+17,019,48,453,TX,Travis County,38,52,2673
+17,019,17,075,IL,Iroquois County,37,58,2033
+17,019,36,061,NY,New York County,36,41,1582
+17,019,55,025,WI,Dane County,35,64,1987
+17,019,17,039,IL,De Witt County,34,56,1757
+17,019,06,081,CA,San Mateo County,33,35,2578
+17,019,17,089,IL,Kane County,31,55,1518
+17,019,06,075,CA,San Francisco County,30,31,1734
+17,019,13,121,GA,Fulton County,30,49,1755
+17,019,29,510,MO,St. Louis city,30,36,1175
+17,019,48,113,TX,Dallas County,30,45,1759
+17,019,06,059,CA,Orange County,29,37,1218
+17,019,18,157,IN,Tippecanoe County,28,49,1257
+17,019,17,119,IL,Madison County,26,39,1499
+17,019,12,071,FL,Lee County,25,43,2823
+17,019,17,179,IL,Tazewell County,25,37,654
+17,019,39,049,OH,Franklin County,25,64,1151
+17,019,48,085,TX,Collin County,25,46,1217
+17,019,32,003,NV,Clark County,24,44,1351
+17,019,12,057,FL,Hillsborough County,23,44,1074
+17,019,12,095,FL,Orange County,23,28,886
+17,019,17,091,IL,Kankakee County,22,36,839
+17,019,35,001,NM,Bernalillo County,22,34,1473
+17,019,17,163,IL,St. Clair County,21,34,781
+17,019,27,053,MN,Hennepin County,21,32,1434
+17,019,42,003,PA,Allegheny County,21,32,1465
+17,019,48,439,TX,Tarrant County,21,39,845
+17,019,55,079,WI,Milwaukee County,21,29,810
+17,019,17,201,IL,Winnebago County,20,28,1162
+17,019,18,057,IN,Hamilton County,20,36,1596
+17,019,25,025,MA,Suffolk County,20,27,1080
+17,019,58,000,SS,Other flows - Same State,293,501,16284
+17,019,59,000,DS,Other flows - Different State,2197,3762,144983
+17,019,59,001,DS,Other flows - Northeast,281,406,16014
+17,019,59,003,DS,Other flows - Midwest,603,1015,37139
+17,019,59,005,DS,Other flows - South,933,1726,59905
+17,019,59,007,DS,Other flows - West,380,615,31925
+17,019,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,021,96,000,IL,Christian County Total Migration-US and Foreign,684,1280,31726
+17,021,97,000,IL,Christian County Total Migration-US,684,1280,31726
+17,021,97,001,IL,Christian County Total Migration-Same State,486,911,22143
+17,021,97,003,IL,Christian County Total Migration-Different State,198,369,9583
+17,021,17,021,IL,Christian County Non-migrants,12104,24964,773068
+17,021,17,167,IL,Sangamon County,134,247,6821
+17,021,17,173,IL,Shelby County,76,151,3620
+17,021,17,115,IL,Macon County,66,124,2569
+17,021,17,135,IL,Montgomery County,50,122,2417
+17,021,58,000,SS,Other flows - Same State,160,267,6716
+17,021,59,000,DS,Other flows - Different State,198,369,9583
+17,021,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,021,59,003,DS,Other flows - Midwest,75,144,3098
+17,021,59,005,DS,Other flows - South,89,174,4807
+17,021,59,007,DS,Other flows - West,34,51,1678
+17,023,96,000,IL,Clark County Total Migration-US and Foreign,348,682,15790
+17,023,97,000,IL,Clark County Total Migration-US,348,682,15790
+17,023,97,001,IL,Clark County Total Migration-Same State,190,348,7804
+17,023,97,003,IL,Clark County Total Migration-Different State,158,334,7985
+17,023,17,023,IL,Clark County Non-migrants,5747,12554,368924
+17,023,18,167,IN,Vigo County,56,104,2130
+17,023,17,045,IL,Edgar County,38,78,1314
+17,023,17,029,IL,Coles County,37,52,1285
+17,023,17,035,IL,Cumberland County,32,61,1697
+17,023,17,033,IL,Crawford County,31,63,1260
+17,023,58,000,SS,Other flows - Same State,52,94,2249
+17,023,59,000,DS,Other flows - Different State,102,230,5855
+17,023,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,023,59,003,DS,Other flows - Midwest,53,109,3163
+17,023,59,005,DS,Other flows - South,49,121,2693
+17,023,59,007,DS,Other flows - West,-1,-1,-1
+17,025,96,000,IL,Clay County Total Migration-US and Foreign,253,474,10508
+17,025,97,000,IL,Clay County Total Migration-US,253,474,10508
+17,025,97,001,IL,Clay County Total Migration-Same State,186,362,7530
+17,025,97,003,IL,Clay County Total Migration-Different State,67,112,2978
+17,025,17,025,IL,Clay County Non-migrants,4969,10837,276169
+17,025,17,191,IL,Wayne County,45,83,1603
+17,025,17,049,IL,Effingham County,33,55,1314
+17,025,17,159,IL,Richland County,25,39,920
+17,025,58,000,SS,Other flows - Same State,83,185,3694
+17,025,59,000,DS,Other flows - Different State,67,112,2978
+17,025,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,025,59,003,DS,Other flows - Midwest,33,52,1381
+17,025,59,005,DS,Other flows - South,34,60,1597
+17,025,59,007,DS,Other flows - West,-1,-1,-1
+17,025,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,027,96,000,IL,Clinton County Total Migration-US and Foreign,846,1542,44631
+17,027,97,000,IL,Clinton County Total Migration-US,846,1542,44631
+17,027,97,001,IL,Clinton County Total Migration-Same State,615,1149,32096
+17,027,97,003,IL,Clinton County Total Migration-Different State,231,393,12534
+17,027,17,027,IL,Clinton County Non-migrants,13804,30208,1142309
+17,027,17,163,IL,St. Clair County,164,316,10403
+17,027,17,121,IL,Marion County,149,291,6435
+17,027,17,119,IL,Madison County,115,191,5969
+17,027,17,189,IL,Washington County,42,75,2471
+17,027,17,005,IL,Bond County,27,69,1144
+17,027,29,189,MO,St. Louis County,25,34,1539
+17,027,17,081,IL,Jefferson County,20,35,824
+17,027,58,000,SS,Other flows - Same State,98,172,4850
+17,027,59,000,DS,Other flows - Different State,206,359,10995
+17,027,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,027,59,003,DS,Other flows - Midwest,91,169,4331
+17,027,59,005,DS,Other flows - South,86,143,4691
+17,027,59,007,DS,Other flows - West,29,47,1974
+17,027,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,029,96,000,IL,Coles County Total Migration-US and Foreign,1350,2385,58209
+17,029,97,000,IL,Coles County Total Migration-US,1350,2385,58209
+17,029,97,001,IL,Coles County Total Migration-Same State,835,1456,31304
+17,029,97,003,IL,Coles County Total Migration-Different State,515,929,26906
+17,029,17,029,IL,Coles County Non-migrants,16219,33216,1034529
+17,029,17,019,IL,Champaign County,112,179,4035
+17,029,17,041,IL,Douglas County,78,143,2642
+17,029,17,035,IL,Cumberland County,66,136,3785
+17,029,17,173,IL,Shelby County,66,128,2507
+17,029,17,031,IL,Cook County,63,92,1505
+17,029,17,139,IL,Moultrie County,58,99,2032
+17,029,17,049,IL,Effingham County,40,79,1985
+17,029,17,045,IL,Edgar County,34,92,1297
+17,029,17,023,IL,Clark County,33,59,1486
+17,029,17,115,IL,Macon County,28,52,1104
+17,029,17,043,IL,DuPage County,23,29,898
+17,029,58,000,SS,Other flows - Same State,234,368,8029
+17,029,59,000,DS,Other flows - Different State,515,929,26906
+17,029,59,001,DS,Other flows - Northeast,28,57,1449
+17,029,59,003,DS,Other flows - Midwest,174,325,8854
+17,029,59,005,DS,Other flows - South,232,415,12736
+17,029,59,007,DS,Other flows - West,81,132,3866
+17,029,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,031,96,000,IL,Cook County Total Migration-US and Foreign,106667,188818,11235590
+17,031,97,000,IL,Cook County Total Migration-US,106486,188520,11227208
+17,031,97,001,IL,Cook County Total Migration-Same State,40636,78531,3333157
+17,031,97,003,IL,Cook County Total Migration-Different State,65850,109989,7894051
+17,031,98,000,IL,Cook County Total Migration-Foreign,181,298,8382
+17,031,17,031,IL,Cook County Non-migrants,1995248,4053549,186550717
+17,031,17,043,IL,DuPage County,12677,23512,1174014
+17,031,17,197,IL,Will County,7964,16372,570940
+17,031,17,097,IL,Lake County,7382,14757,797976
+17,031,18,089,IN,Lake County,4475,9307,243464
+17,031,17,089,IL,Kane County,4374,8518,299588
+17,031,17,111,IL,McHenry County,2559,4915,185171
+17,031,06,037,CA,Los Angeles County,2104,2881,211337
+17,031,04,013,AZ,Maricopa County,2030,3603,216996
+17,031,53,033,WA,King County,1153,1589,121586
+17,031,08,031,CO,Denver County,1045,1305,102865
+17,031,36,061,NY,New York County,1028,1204,196373
+17,031,32,003,NV,Clark County,967,1651,70474
+17,031,55,079,WI,Milwaukee County,877,1421,58789
+17,031,48,201,TX,Harris County,860,1542,75633
+17,031,06,073,CA,San Diego County,844,1297,78859
+17,031,48,113,TX,Dallas County,820,1314,85531
+17,031,48,453,TX,Travis County,787,1189,190242
+17,031,27,053,MN,Hennepin County,693,1061,67887
+17,031,17,093,IL,Kendall County,661,1371,42124
+17,031,17,201,IL,Winnebago County,656,1309,28244
+17,031,55,025,WI,Dane County,618,955,57010
+17,031,36,047,NY,Kings County,605,722,50015
+17,031,06,075,CA,San Francisco County,599,728,69822
+17,031,13,121,GA,Fulton County,596,910,58965
+17,031,26,125,MI,Oakland County,589,903,50951
+17,031,12,086,FL,Miami-Dade County,583,889,205250
+17,031,18,097,IN,Marion County,583,1008,34915
+17,031,18,127,IN,Porter County,566,1126,52110
+17,031,06,085,CA,Santa Clara County,564,802,66680
+17,031,17,019,IL,Champaign County,524,892,28466
+17,031,06,059,CA,Orange County,506,860,62069
+17,031,25,017,MA,Middlesex County,487,710,54729
+17,031,47,037,TN,Davidson County,474,760,59787
+17,031,11,001,DC,District of Columbia,466,567,51028
+17,031,12,099,FL,Palm Beach County,463,776,153306
+17,031,39,049,OH,Franklin County,458,793,41538
+17,031,06,001,CA,Alameda County,456,643,48123
+17,031,12,071,FL,Lee County,452,787,123839
+17,031,17,037,IL,DeKalb County,447,866,16944
+17,031,12,103,FL,Pinellas County,437,695,70699
+17,031,12,011,FL,Broward County,435,703,60155
+17,031,12,057,FL,Hillsborough County,430,780,37006
+17,031,26,163,MI,Wayne County,430,673,36212
+17,031,17,091,IL,Kankakee County,411,804,20046
+17,031,48,439,TX,Tarrant County,405,791,38739
+17,031,26,081,MI,Kent County,404,698,47013
+17,031,37,119,NC,Mecklenburg County,402,684,45705
+17,031,39,035,OH,Cuyahoga County,393,627,35570
+17,031,12,021,FL,Collier County,389,679,308383
+17,031,48,085,TX,Collin County,385,832,51585
+17,031,29,189,MO,St. Louis County,383,615,40704
+17,031,12,095,FL,Orange County,373,645,33205
+17,031,25,025,MA,Suffolk County,366,437,40209
+17,031,55,059,WI,Kenosha County,366,588,56754
+17,031,17,113,IL,McLean County,333,571,17773
+17,031,48,029,TX,Bexar County,331,629,26734
+17,031,42,101,PA,Philadelphia County,326,405,28024
+17,031,26,021,MI,Berrien County,316,560,130081
+17,031,26,161,MI,Washtenaw County,304,438,43688
+17,031,17,167,IL,Sangamon County,301,578,18803
+17,031,12,115,FL,Sarasota County,300,575,87473
+17,031,18,057,IN,Hamilton County,297,596,36230
+17,031,39,061,OH,Hamilton County,293,473,29416
+17,031,42,003,PA,Allegheny County,292,441,28643
+17,031,55,127,WI,Walworth County,291,529,79430
+17,031,37,183,NC,Wake County,283,533,37108
+17,031,41,051,OR,Multnomah County,282,367,24115
+17,031,04,019,AZ,Pima County,275,455,30891
+17,031,08,059,CO,Jefferson County,261,412,31760
+17,031,55,133,WI,Waukesha County,261,462,30820
+17,031,13,089,GA,DeKalb County,259,413,21616
+17,031,18,141,IN,St. Joseph County,258,463,16244
+17,031,34,017,NJ,Hudson County,256,351,36091
+17,031,48,121,TX,Denton County,255,512,24812
+17,031,51,059,VA,Fairfax County,253,422,29238
+17,031,18,091,IN,LaPorte County,251,443,46710
+17,031,06,065,CA,Riverside County,249,435,27526
+17,031,47,157,TN,Shelby County,238,465,15740
+17,031,29,510,MO,St. Louis city,227,291,17774
+17,031,24,031,MD,Montgomery County,224,387,25654
+17,031,36,081,NY,Queens County,224,312,15415
+17,031,08,013,CO,Boulder County,219,335,31340
+17,031,19,153,IA,Polk County,215,364,14680
+17,031,13,067,GA,Cobb County,212,374,18393
+17,031,06,081,CA,San Mateo County,211,324,30529
+17,031,08,005,CO,Arapahoe County,211,326,25660
+17,031,27,123,MN,Ramsey County,210,371,14510
+17,031,18,157,IN,Tippecanoe County,209,408,8135
+17,031,13,135,GA,Gwinnett County,208,424,10932
+17,031,20,091,KS,Johnson County,208,337,25040
+17,031,21,111,KY,Jefferson County,208,329,17984
+17,031,17,143,IL,Peoria County,203,360,13223
+17,031,49,035,UT,Salt Lake County,188,304,18259
+17,031,08,041,CO,El Paso County,185,320,14161
+17,031,12,031,FL,Duval County,176,293,13609
+17,031,17,099,IL,LaSalle County,176,280,9681
+17,031,55,101,WI,Racine County,171,349,11390
+17,031,06,067,CA,Sacramento County,168,286,14605
+17,031,17,063,IL,Grundy County,167,290,9820
+17,031,19,103,IA,Johnson County,166,287,8096
+17,031,29,095,MO,Jackson County,166,277,13801
+17,031,12,081,FL,Manatee County,162,308,26414
+17,031,48,491,TX,Williamson County,162,341,18133
+17,031,51,013,VA,Arlington County,159,215,19931
+17,031,18,003,IN,Allen County,157,347,10136
+17,031,48,157,TX,Fort Bend County,155,340,12898
+17,031,17,007,IL,Boone County,154,291,8714
+17,031,15,003,HI,Honolulu County,152,228,13019
+17,031,04,021,AZ,Pinal County,150,271,13210
+17,031,06,013,CA,Contra Costa County,149,270,23693
+17,031,12,101,FL,Pasco County,146,253,9190
+17,031,12,105,FL,Polk County,146,251,8173
+17,031,26,099,MI,Macomb County,140,241,10801
+17,031,09,001,CT,Fairfield County,139,208,15735
+17,031,37,063,NC,Durham County,139,202,13192
+17,031,26,077,MI,Kalamazoo County,136,246,12538
+17,031,31,055,NE,Douglas County,135,195,10543
+17,031,06,071,CA,San Bernardino County,133,272,8373
+17,031,55,009,WI,Brown County,133,244,8960
+17,031,08,035,CO,Douglas County,131,233,18212
+17,031,22,071,LA,Orleans Parish,131,183,9368
+17,031,26,139,MI,Ottawa County,130,253,20750
+17,031,45,019,SC,Charleston County,124,203,19374
+17,031,47,187,TN,Williamson County,121,272,30096
+17,031,24,510,MD,Baltimore city,116,142,8551
+17,031,53,053,WA,Pierce County,114,183,7294
+17,031,09,009,CT,New Haven County,112,146,8150
+17,031,17,183,IL,Vermilion County,112,264,2278
+17,031,19,163,IA,Scott County,112,201,4730
+17,031,35,001,NM,Bernalillo County,111,183,6859
+17,031,08,069,CO,Larimer County,110,165,11322
+17,031,17,161,IL,Rock Island County,108,196,4936
+17,031,19,113,IA,Linn County,108,195,4157
+17,031,25,021,MA,Norfolk County,108,157,11833
+17,031,26,065,MI,Ingham County,108,169,7157
+17,031,34,023,NJ,Middlesex County,108,168,10670
+17,031,42,091,PA,Montgomery County,106,169,12226
+17,031,12,117,FL,Seminole County,105,201,9444
+17,031,18,105,IN,Monroe County,105,172,8956
+17,031,55,105,WI,Rock County,105,188,4664
+17,031,39,113,OH,Montgomery County,104,174,7653
+17,031,12,097,FL,Osceola County,103,179,5554
+17,031,36,055,NY,Monroe County,103,180,13668
+17,031,08,001,CO,Adams County,102,160,7811
+17,031,34,003,NJ,Bergen County,101,189,14423
+17,031,36,119,NY,Westchester County,100,172,26809
+17,031,53,061,WA,Snohomish County,100,183,8190
+17,031,57,005,FR,Foreign - APO/FPO ZIPs,100,170,4933
+17,031,09,003,CT,Hartford County,99,157,10704
+17,031,12,009,FL,Brevard County,99,177,8755
+17,031,26,005,MI,Allegan County,99,184,18381
+17,031,17,077,IL,Jackson County,98,167,2991
+17,031,19,061,IA,Dubuque County,98,222,3414
+17,031,48,141,TX,El Paso County,98,192,4527
+17,031,41,067,OR,Washington County,97,135,8379
+17,031,47,093,TN,Knox County,97,169,7410
+17,031,05,007,AR,Benton County,95,181,9343
+17,031,17,119,IL,Madison County,94,151,5875
+17,031,37,021,NC,Buncombe County,94,145,9490
+17,031,12,109,FL,St. Johns County,93,188,22521
+17,031,29,183,MO,St. Charles County,93,150,8795
+17,031,17,115,IL,Macon County,91,174,3811
+17,031,27,037,MN,Dakota County,91,160,6582
+17,031,48,339,TX,Montgomery County,88,151,8760
+17,031,36,059,NY,Nassau County,87,135,9312
+17,031,47,065,TN,Hamilton County,87,157,7090
+17,031,39,153,OH,Summit County,84,156,8212
+17,031,55,139,WI,Winnebago County,84,127,4465
+17,031,18,039,IN,Elkhart County,83,176,3585
+17,031,55,089,WI,Ozaukee County,82,155,10786
+17,031,57,003,FR,Foreign - Puerto Rico,81,134,3527
+17,031,12,127,FL,Volusia County,80,138,9454
+17,031,26,159,MI,Van Buren County,80,155,10886
+17,031,21,067,KY,Fayette County,78,147,7572
+17,031,24,033,MD,Prince George's County,78,120,4801
+17,031,37,081,NC,Guilford County,78,132,5581
+17,031,45,013,SC,Beaufort County,78,143,54221
+17,031,06,111,CA,Ventura County,76,103,7492
+17,031,36,029,NY,Erie County,76,111,5763
+17,031,36,103,NY,Suffolk County,76,118,8175
+17,031,17,141,IL,Ogle County,75,120,5620
+17,031,40,109,OK,Oklahoma County,75,131,6500
+17,031,48,027,TX,Bell County,75,137,2458
+17,031,51,810,VA,Virginia Beach city,75,130,6996
+17,031,17,163,IL,St. Clair County,74,119,4855
+17,031,12,015,FL,Charlotte County,73,120,9744
+17,031,24,005,MD,Baltimore County,73,136,7296
+17,031,40,143,OK,Tulsa County,73,120,4723
+17,031,44,007,RI,Providence County,73,106,7085
+17,031,16,001,ID,Ada County,72,124,9623
+17,031,34,027,NJ,Morris County,72,127,12623
+17,031,47,149,TN,Rutherford County,71,133,4621
+17,031,17,179,IL,Tazewell County,69,121,4875
+17,031,32,031,NV,Washoe County,68,105,7886
+17,031,12,069,FL,Lake County,67,115,5980
+17,031,12,119,FL,Sumter County,67,114,10366
+17,031,13,063,GA,Clayton County,67,134,1737
+17,031,39,041,OH,Delaware County,67,128,11924
+17,031,45,045,SC,Greenville County,67,116,9485
+17,031,51,510,VA,Alexandria city,66,108,5511
+17,031,24,003,MD,Anne Arundel County,63,92,5402
+17,031,37,051,NC,Cumberland County,63,107,2837
+17,031,37,135,NC,Orange County,63,103,6087
+17,031,42,029,PA,Chester County,63,114,8323
+17,031,12,083,FL,Marion County,62,104,9185
+17,031,34,013,NJ,Essex County,62,110,6952
+17,031,47,125,TN,Montgomery County,62,121,3430
+17,031,39,095,OH,Lucas County,61,92,4182
+17,031,29,019,MO,Boone County,60,96,3380
+17,031,18,063,IN,Hendricks County,59,118,4933
+17,031,47,165,TN,Sumner County,59,118,4706
+17,031,06,041,CA,Marin County,58,105,18264
+17,031,25,009,MA,Essex County,58,79,7012
+17,031,27,109,MN,Olmsted County,58,104,4366
+17,031,39,017,OH,Butler County,58,117,4174
+17,031,05,119,AR,Pulaski County,56,94,3392
+17,031,17,085,IL,Jo Daviess County,56,106,8483
+17,031,13,117,GA,Forsyth County,55,115,6578
+17,031,13,151,GA,Henry County,55,109,2432
+17,031,34,021,NJ,Mercer County,55,87,5598
+17,031,13,051,GA,Chatham County,54,87,4210
+17,031,17,177,IL,Stephenson County,54,102,2955
+17,031,27,163,MN,Washington County,54,109,5011
+17,031,01,073,AL,Jefferson County,53,91,3374
+17,031,01,089,AL,Madison County,53,88,3099
+17,031,10,003,DE,New Castle County,53,90,6340
+17,031,55,029,WI,Door County,53,83,4160
+17,031,06,019,CA,Fresno County,52,100,3961
+17,031,12,001,FL,Alachua County,52,88,3829
+17,031,17,029,IL,Coles County,52,80,2466
+17,031,25,027,MA,Worcester County,52,90,4507
+17,031,27,003,MN,Anoka County,52,77,2919
+17,031,42,017,PA,Bucks County,52,95,7905
+17,031,55,087,WI,Outagamie County,52,77,3532
+17,031,06,083,CA,Santa Barbara County,51,73,4294
+17,031,17,103,IL,Lee County,51,86,3700
+17,031,48,215,TX,Hidalgo County,51,83,3439
+17,031,51,107,VA,Loudoun County,51,96,5829
+17,031,12,033,FL,Escambia County,50,83,5414
+17,031,51,153,VA,Prince William County,50,83,3446
+17,031,08,014,CO,Broomfield County,49,76,4667
+17,031,17,109,IL,McDonough County,49,76,1346
+17,031,26,027,MI,Cass County,49,86,7484
+17,031,26,055,MI,Grand Traverse County,49,89,11066
+17,031,37,067,NC,Forsyth County,49,79,4465
+17,031,12,111,FL,St. Lucie County,48,91,3666
+17,031,24,027,MD,Howard County,48,99,5116
+17,031,34,035,NJ,Somerset County,48,83,4970
+17,031,51,087,VA,Henrico County,48,96,6311
+17,031,04,025,AZ,Yavapai County,47,65,6353
+17,031,26,093,MI,Livingston County,47,59,3871
+17,031,45,079,SC,Richland County,47,93,3958
+17,031,18,067,IN,Howard County,45,100,1086
+17,031,23,005,ME,Cumberland County,45,66,4128
+17,031,36,005,NY,Bronx County,45,69,2170
+17,031,49,043,UT,Summit County,45,103,49105
+17,031,06,053,CA,Monterey County,44,79,10252
+17,031,18,073,IN,Jasper County,44,73,2677
+17,031,33,011,NH,Hillsborough County,44,59,5166
+17,031,35,049,NM,Santa Fe County,44,71,5640
+17,031,45,051,SC,Horry County,44,92,3697
+17,031,51,760,VA,Richmond city,44,57,6228
+17,031,53,011,WA,Clark County,44,77,10651
+17,031,55,039,WI,Fond du Lac County,44,83,1831
+17,031,55,063,WI,La Crosse County,44,82,2485
+17,031,12,087,FL,Monroe County,43,73,19714
+17,031,18,163,IN,Vanderburgh County,43,71,2153
+17,031,55,111,WI,Sauk County,43,64,2580
+17,031,12,061,FL,Indian River County,42,65,21952
+17,031,19,049,IA,Dallas County,42,65,3460
+17,031,26,049,MI,Genesee County,42,68,2916
+17,031,34,039,NJ,Union County,42,65,4067
+17,031,39,165,OH,Warren County,42,76,4761
+17,031,47,189,TN,Wilson County,42,87,4340
+17,031,50,007,VT,Chittenden County,42,60,3396
+17,031,53,035,WA,Kitsap County,42,66,5016
+17,031,12,085,FL,Martin County,41,76,14915
+17,031,20,173,KS,Sedgwick County,41,68,2406
+17,031,25,001,MA,Barnstable County,41,66,9369
+17,031,45,091,SC,York County,41,68,5451
+17,031,48,041,TX,Brazos County,41,74,4433
+17,031,17,095,IL,Knox County,40,65,1430
+17,031,19,169,IA,Story County,40,67,2633
+17,031,06,095,CA,Solano County,39,60,2123
+17,031,42,045,PA,Delaware County,39,63,7483
+17,031,45,015,SC,Berkeley County,39,56,3742
+17,031,48,209,TX,Hays County,39,68,3624
+17,031,51,710,VA,Norfolk city,39,52,2348
+17,031,55,117,WI,Sheboygan County,39,72,5777
+17,031,06,097,CA,Sonoma County,38,57,5317
+17,031,17,011,IL,Bureau County,38,57,1996
+17,031,17,075,IL,Iroquois County,38,82,2304
+17,031,36,067,NY,Onondaga County,38,46,2624
+17,031,17,199,IL,Williamson County,37,63,2261
+17,031,22,033,LA,East Baton Rouge Parish,37,51,2733
+17,031,31,109,NE,Lancaster County,37,62,2226
+17,031,05,143,AR,Washington County,36,68,2901
+17,031,08,037,CO,Eagle County,36,54,10538
+17,031,13,097,GA,Douglas County,36,66,1124
+17,031,18,011,IN,Boone County,36,76,6280
+17,031,26,121,MI,Muskegon County,36,55,3192
+17,031,30,031,MT,Gallatin County,36,66,5954
+17,031,36,109,NY,Tompkins County,36,52,2976
+17,031,41,039,OR,Lane County,36,49,3214
+17,031,51,003,VA,Albemarle County,36,56,3645
+17,031,06,029,CA,Kern County,35,72,1633
+17,031,06,077,CA,San Joaquin County,35,71,2057
+17,031,12,019,FL,Clay County,35,78,1923
+17,031,20,045,KS,Douglas County,35,52,2419
+17,031,28,033,MS,DeSoto County,35,62,1696
+17,031,28,049,MS,Hinds County,35,50,1767
+17,031,34,025,NJ,Monmouth County,35,51,5421
+17,031,12,073,FL,Leon County,34,43,1582
+17,031,17,073,IL,Henry County,34,58,2037
+17,031,26,089,MI,Leelanau County,34,59,19450
+17,031,34,007,NJ,Camden County,34,65,2481
+17,031,37,179,NC,Union County,34,98,4653
+17,031,42,049,PA,Erie County,34,61,2389
+17,031,02,020,AK,Anchorage Municipality,33,48,2503
+17,031,12,017,FL,Citrus County,33,45,2503
+17,031,34,005,NJ,Burlington County,33,43,2516
+17,031,49,049,UT,Utah County,33,71,2090
+17,031,55,055,WI,Jefferson County,33,53,2955
+17,031,55,125,WI,Vilas County,33,58,6553
+17,031,04,005,AZ,Coconino County,32,41,1770
+17,031,08,123,CO,Weld County,32,48,1887
+17,031,12,035,FL,Flagler County,32,67,2440
+17,031,12,053,FL,Hernando County,32,64,1612
+17,031,19,045,IA,Clinton County,32,69,983
+17,031,37,129,NC,New Hanover County,32,42,2574
+17,031,47,035,TN,Cumberland County,32,57,3618
+17,031,55,131,WI,Washington County,32,53,2093
+17,031,18,081,IN,Johnson County,31,54,2057
+17,031,21,117,KY,Kenton County,31,57,3244
+17,031,33,015,NH,Rockingham County,31,48,2716
+17,031,37,133,NC,Onslow County,31,57,1656
+17,031,39,093,OH,Lorain County,31,55,4269
+17,031,39,151,OH,Stark County,31,56,3216
+17,031,06,061,CA,Placer County,30,47,2566
+17,031,12,091,FL,Okaloosa County,30,45,4054
+17,031,17,105,IL,Livingston County,30,64,1633
+17,031,17,195,IL,Whiteside County,30,45,1278
+17,031,22,051,LA,Jefferson Parish,30,48,1584
+17,031,26,075,MI,Jackson County,30,43,1423
+17,031,26,149,MI,St. Joseph County,30,46,3296
+17,031,27,137,MN,St. Louis County,30,47,1542
+17,031,51,041,VA,Chesterfield County,30,52,2845
+17,031,13,057,GA,Cherokee County,29,49,1831
+17,031,15,009,HI,Maui County,29,39,1369
+17,031,19,013,IA,Black Hawk County,29,55,1111
+17,031,37,097,NC,Iredell County,29,58,3984
+17,031,38,017,ND,Cass County,29,48,1700
+17,031,39,173,OH,Wood County,29,51,3357
+17,031,55,085,WI,Oneida County,29,52,3943
+17,031,56,039,WY,Teton County,29,47,16769
+17,031,01,097,AL,Mobile County,28,47,1513
+17,031,26,025,MI,Calhoun County,28,54,1687
+17,031,29,165,MO,Platte County,28,50,3380
+17,031,34,031,NJ,Passaic County,28,40,1717
+17,031,41,005,OR,Clackamas County,28,48,2817
+17,031,47,119,TN,Maury County,28,54,2381
+17,031,55,073,WI,Marathon County,28,44,2302
+17,031,06,099,CA,Stanislaus County,27,78,1451
+17,031,17,001,IL,Adams County,27,46,2828
+17,031,18,099,IN,Marshall County,27,42,3447
+17,031,29,047,MO,Clay County,27,49,1817
+17,031,35,013,NM,Do??a Ana County,27,52,1883
+17,031,04,015,AZ,Mohave County,26,37,1641
+17,031,06,087,CA,Santa Cruz County,26,39,2342
+17,031,18,149,IN,Starke County,26,47,2169
+17,031,24,021,MD,Frederick County,26,48,2963
+17,031,46,099,SD,Minnehaha County,26,39,2904
+17,031,55,001,WI,Adams County,26,39,1374
+17,031,13,223,GA,Paulding County,25,58,1197
+17,031,18,005,IN,Bartholomew County,25,48,1939
+17,031,19,057,IA,Des Moines County,25,57,687
+17,031,29,077,MO,Greene County,25,28,1222
+17,031,31,153,NE,Sarpy County,25,41,2265
+17,031,36,001,NY,Albany County,25,37,2193
+17,031,42,077,PA,Lehigh County,25,40,2205
+17,031,45,063,SC,Lexington County,25,47,3460
+17,031,48,061,TX,Cameron County,25,43,1152
+17,031,48,187,TX,Guadalupe County,25,54,1198
+17,031,53,063,WA,Spokane County,25,41,1599
+17,031,53,073,WA,Whatcom County,25,38,2582
+17,031,55,021,WI,Columbia County,25,39,2926
+17,031,08,117,CO,Summit County,24,34,3289
+17,031,15,001,HI,Hawaii County,24,32,1727
+17,031,18,167,IN,Vigo County,24,30,1178
+17,031,19,193,IA,Woodbury County,24,52,711
+17,031,21,047,KY,Christian County,24,45,665
+17,031,29,099,MO,Jefferson County,24,35,1807
+17,031,37,025,NC,Cabarrus County,24,49,2404
+17,031,39,085,OH,Lake County,24,36,2314
+17,031,48,039,TX,Brazoria County,24,47,1913
+17,031,53,067,WA,Thurston County,24,32,1148
+17,031,26,047,MI,Emmet County,23,41,4600
+17,031,26,145,MI,Saginaw County,23,34,1216
+17,031,27,019,MN,Carver County,23,49,3641
+17,031,34,029,NJ,Ocean County,23,42,1855
+17,031,37,089,NC,Henderson County,23,38,3565
+17,031,42,071,PA,Lancaster County,23,40,1754
+17,031,48,167,TX,Galveston County,23,38,1247
+17,031,48,303,TX,Lubbock County,23,37,1003
+17,031,55,071,WI,Manitowoc County,23,38,1680
+17,031,13,215,GA,Muscogee County,22,63,810
+17,031,17,015,IL,Carroll County,22,31,1592
+17,031,18,035,IN,Delaware County,22,34,890
+17,031,25,023,MA,Plymouth County,22,43,2627
+17,031,27,145,MN,Stearns County,22,30,1025
+17,031,36,027,NY,Dutchess County,22,34,3027
+17,031,40,027,OK,Cleveland County,22,34,1261
+17,031,42,095,PA,Northampton County,22,27,1524
+17,031,47,105,TN,Loudon County,22,43,4329
+17,031,48,479,TX,Webb County,22,47,850
+17,031,51,650,VA,Hampton city,22,35,752
+17,031,55,035,WI,Eau Claire County,22,33,1615
+17,031,06,055,CA,Napa County,21,31,1804
+17,031,09,011,CT,New London County,21,28,885
+17,031,12,005,FL,Bay County,21,36,1940
+17,031,17,137,IL,Morgan County,21,35,872
+17,031,18,059,IN,Hancock County,21,45,1909
+17,031,18,085,IN,Kosciusko County,21,41,2938
+17,031,25,015,MA,Hampshire County,21,30,1712
+17,031,39,057,OH,Greene County,21,38,1244
+17,031,41,017,OR,Deschutes County,21,28,1499
+17,031,48,397,TX,Rockwall County,21,41,1292
+17,031,51,540,VA,Charlottesville city,21,35,2048
+17,031,55,097,WI,Portage County,21,33,924
+17,031,01,003,AL,Baldwin County,20,42,3048
+17,031,06,113,CA,Yolo County,20,27,873
+17,031,13,245,GA,Richmond County,20,42,683
+17,031,18,111,IN,Newton County,20,49,1785
+17,031,18,151,IN,Steuben County,20,34,2139
+17,031,22,103,LA,St. Tammany Parish,20,32,1813
+17,031,26,103,MI,Marquette County,20,32,1292
+17,031,39,025,OH,Clermont County,20,35,1705
+17,031,41,047,OR,Marion County,20,34,1446
+17,031,45,083,SC,Spartanburg County,20,37,1979
+17,031,48,309,TX,McLennan County,20,33,990
+17,031,53,077,WA,Yakima County,20,40,841
+17,031,58,000,SS,Other flows - Same State,347,537,19207
+17,031,59,000,DS,Other flows - Different State,6367,10919,636524
+17,031,59,001,DS,Other flows - Northeast,781,1246,102956
+17,031,59,003,DS,Other flows - Midwest,2045,3457,148191
+17,031,59,005,DS,Other flows - South,2668,4796,223453
+17,031,59,007,DS,Other flows - West,873,1420,161924
+17,031,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,033,96,000,IL,Crawford County Total Migration-US and Foreign,296,572,14323
+17,033,97,000,IL,Crawford County Total Migration-US,296,572,14323
+17,033,97,001,IL,Crawford County Total Migration-Same State,145,277,5099
+17,033,97,003,IL,Crawford County Total Migration-Different State,151,295,9225
+17,033,17,033,IL,Crawford County Non-migrants,6847,14678,455539
+17,033,17,023,IL,Clark County,27,50,974
+17,033,17,101,IL,Lawrence County,27,54,960
+17,033,58,000,SS,Other flows - Same State,91,173,3165
+17,033,59,000,DS,Other flows - Different State,151,295,9225
+17,033,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,033,59,003,DS,Other flows - Midwest,90,178,5448
+17,033,59,005,DS,Other flows - South,40,76,2450
+17,033,59,007,DS,Other flows - West,21,41,1327
+17,035,96,000,IL,Cumberland County Total Migration-US and Foreign,274,548,13056
+17,035,97,000,IL,Cumberland County Total Migration-US,274,548,13056
+17,035,97,001,IL,Cumberland County Total Migration-Same State,217,430,10285
+17,035,97,003,IL,Cumberland County Total Migration-Different State,57,118,2771
+17,035,17,035,IL,Cumberland County Non-migrants,3857,8529,243805
+17,035,17,029,IL,Coles County,70,129,3134
+17,035,17,049,IL,Effingham County,45,97,2512
+17,035,17,023,IL,Clark County,27,53,879
+17,035,58,000,SS,Other flows - Same State,75,151,3761
+17,035,59,000,DS,Other flows - Different State,57,118,2771
+17,035,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,035,59,003,DS,Other flows - Midwest,21,36,1324
+17,035,59,005,DS,Other flows - South,36,82,1447
+17,035,59,007,DS,Other flows - West,-1,-1,-1
+17,035,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,037,96,000,IL,DeKalb County Total Migration-US and Foreign,3446,6078,189130
+17,037,97,000,IL,DeKalb County Total Migration-US,3446,6078,189130
+17,037,97,001,IL,DeKalb County Total Migration-Same State,2244,3955,111924
+17,037,97,003,IL,DeKalb County Total Migration-Different State,1202,2123,77207
+17,037,17,037,IL,DeKalb County Non-migrants,35678,75914,2536962
+17,037,17,031,IL,Cook County,469,711,16989
+17,037,17,089,IL,Kane County,456,825,30567
+17,037,17,043,IL,DuPage County,207,307,9119
+17,037,17,093,IL,Kendall County,182,367,10314
+17,037,17,141,IL,Ogle County,167,343,8117
+17,037,17,099,IL,LaSalle County,158,335,7779
+17,037,17,201,IL,Winnebago County,143,230,5780
+17,037,17,111,IL,McHenry County,81,143,4676
+17,037,17,197,IL,Will County,62,117,3441
+17,037,17,103,IL,Lee County,52,111,2946
+17,037,04,013,AZ,Maricopa County,47,74,3118
+17,037,17,097,IL,Lake County,44,67,2270
+17,037,17,007,IL,Boone County,33,87,1742
+17,037,55,025,WI,Dane County,23,37,1682
+17,037,55,079,WI,Milwaukee County,20,40,678
+17,037,58,000,SS,Other flows - Same State,190,312,8185
+17,037,59,000,DS,Other flows - Different State,1112,1972,71729
+17,037,59,001,DS,Other flows - Northeast,66,93,3080
+17,037,59,003,DS,Other flows - Midwest,376,699,24897
+17,037,59,005,DS,Other flows - South,483,886,33989
+17,037,59,007,DS,Other flows - West,187,294,9762
+17,037,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,039,96,000,IL,De Witt County Total Migration-US and Foreign,369,673,15973
+17,039,97,000,IL,De Witt County Total Migration-US,369,673,15973
+17,039,97,001,IL,De Witt County Total Migration-Same State,260,484,8932
+17,039,97,003,IL,De Witt County Total Migration-Different State,109,189,7042
+17,039,17,039,IL,De Witt County Non-migrants,5975,12582,414302
+17,039,17,113,IL,McLean County,82,162,4865
+17,039,17,115,IL,Macon County,46,89,2250
+17,039,17,019,IL,Champaign County,37,61,1211
+17,039,17,107,IL,Logan County,23,47,1303
+17,039,58,000,SS,Other flows - Same State,72,125,-698
+17,039,59,000,DS,Other flows - Different State,109,189,7042
+17,039,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,039,59,003,DS,Other flows - Midwest,30,68,1915
+17,039,59,005,DS,Other flows - South,58,88,3761
+17,039,59,007,DS,Other flows - West,21,33,1366
+17,041,96,000,IL,Douglas County Total Migration-US and Foreign,550,1048,25800
+17,041,97,000,IL,Douglas County Total Migration-US,550,1048,25800
+17,041,97,001,IL,Douglas County Total Migration-Same State,399,769,17199
+17,041,97,003,IL,Douglas County Total Migration-Different State,151,279,8602
+17,041,17,041,IL,Douglas County Non-migrants,7741,17787,511524
+17,041,17,019,IL,Champaign County,109,176,4607
+17,041,17,029,IL,Coles County,78,163,2911
+17,041,17,139,IL,Moultrie County,60,151,2678
+17,041,17,147,IL,Piatt County,33,69,1400
+17,041,58,000,SS,Other flows - Same State,119,210,5602
+17,041,59,000,DS,Other flows - Different State,151,279,8602
+17,041,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,041,59,003,DS,Other flows - Midwest,63,112,3658
+17,041,59,005,DS,Other flows - South,60,118,3316
+17,041,59,007,DS,Other flows - West,28,49,1628
+17,041,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,043,96,000,IL,DuPage County Total Migration-US and Foreign,29949,54428,2987181
+17,043,97,000,IL,DuPage County Total Migration-US,29927,54384,2985522
+17,043,97,001,IL,DuPage County Total Migration-Same State,18795,33571,1391121
+17,043,97,003,IL,DuPage County Total Migration-Different State,11132,20813,1594400
+17,043,98,000,IL,DuPage County Total Migration-Foreign,22,44,1660
+17,043,17,043,IL,DuPage County Non-migrants,356217,791816,44393538
+17,043,17,031,IL,Cook County,9103,14814,669138
+17,043,17,089,IL,Kane County,3268,6235,247636
+17,043,17,197,IL,Will County,3200,6489,246177
+17,043,17,093,IL,Kendall County,1015,2028,66198
+17,043,04,013,AZ,Maricopa County,532,968,73305
+17,043,17,097,IL,Lake County,530,964,50625
+17,043,17,111,IL,McHenry County,470,884,32136
+17,043,06,037,CA,Los Angeles County,226,327,19016
+17,043,17,037,IL,DeKalb County,217,376,12469
+17,043,18,089,IN,Lake County,197,394,11244
+17,043,12,071,FL,Lee County,161,292,69406
+17,043,17,201,IL,Winnebago County,148,277,8287
+17,043,12,021,FL,Collier County,145,293,99931
+17,043,32,003,NV,Clark County,145,239,13496
+17,043,12,057,FL,Hillsborough County,125,262,12345
+17,043,06,073,CA,San Diego County,124,226,12727
+17,043,53,033,WA,King County,124,230,16542
+17,043,55,079,WI,Milwaukee County,123,162,10040
+17,043,08,031,CO,Denver County,122,167,10761
+17,043,48,085,TX,Collin County,115,325,13538
+17,043,48,201,TX,Harris County,115,250,12175
+17,043,48,113,TX,Dallas County,112,186,15924
+17,043,06,059,CA,Orange County,111,209,11701
+17,043,55,025,WI,Dane County,110,185,9114
+17,043,12,103,FL,Pinellas County,109,192,23896
+17,043,48,453,TX,Travis County,100,176,15406
+17,043,17,099,IL,LaSalle County,97,179,5054
+17,043,47,037,TN,Davidson County,93,156,18162
+17,043,12,115,FL,Sarasota County,91,174,24621
+17,043,26,125,MI,Oakland County,90,169,10998
+17,043,37,119,NC,Mecklenburg County,84,189,14628
+17,043,12,081,FL,Manatee County,80,149,15799
+17,043,17,019,IL,Champaign County,78,122,6516
+17,043,18,097,IN,Marion County,78,117,6726
+17,043,27,053,MN,Hennepin County,77,120,8642
+17,043,12,011,FL,Broward County,74,136,15016
+17,043,29,189,MO,St. Louis County,73,158,8804
+17,043,48,121,TX,Denton County,73,155,10500
+17,043,17,113,IL,McLean County,72,113,4039
+17,043,48,029,TX,Bexar County,72,167,5587
+17,043,36,061,NY,New York County,70,94,5384
+17,043,06,085,CA,Santa Clara County,69,114,7699
+17,043,55,127,WI,Walworth County,69,132,16137
+17,043,12,095,FL,Orange County,68,158,9264
+17,043,17,063,IL,Grundy County,68,119,5490
+17,043,48,439,TX,Tarrant County,68,182,8627
+17,043,55,059,WI,Kenosha County,68,127,5668
+17,043,26,081,MI,Kent County,66,122,5734
+17,043,04,019,AZ,Pima County,65,127,9935
+17,043,12,099,FL,Palm Beach County,63,138,14813
+17,043,39,049,OH,Franklin County,62,109,5691
+17,043,12,086,FL,Miami-Dade County,61,95,5567
+17,043,13,121,GA,Fulton County,59,121,6667
+17,043,37,183,NC,Wake County,57,111,5527
+17,043,08,041,CO,El Paso County,56,108,4944
+17,043,18,057,IN,Hamilton County,56,131,6758
+17,043,48,491,TX,Williamson County,56,148,7642
+17,043,17,143,IL,Peoria County,55,134,4670
+17,043,26,021,MI,Berrien County,55,129,9706
+17,043,47,187,TN,Williamson County,54,162,19154
+17,043,55,133,WI,Waukesha County,54,110,5558
+17,043,06,001,CA,Alameda County,51,90,5981
+17,043,08,059,CO,Jefferson County,49,93,6588
+17,043,47,093,TN,Knox County,49,82,6186
+17,043,12,101,FL,Pasco County,48,97,6617
+17,043,18,127,IN,Porter County,48,96,4930
+17,043,25,017,MA,Middlesex County,48,74,4739
+17,043,48,157,TX,Fort Bend County,47,135,5262
+17,043,06,065,CA,Riverside County,45,92,2817
+17,043,17,091,IL,Kankakee County,45,66,2266
+17,043,26,163,MI,Wayne County,45,78,3837
+17,043,08,005,CO,Arapahoe County,43,82,3671
+17,043,08,035,CO,Douglas County,43,82,5859
+17,043,12,009,FL,Brevard County,41,90,6604
+17,043,39,035,OH,Cuyahoga County,41,67,3815
+17,043,06,075,CA,San Francisco County,40,52,4920
+17,043,45,019,SC,Charleston County,40,79,7745
+17,043,04,021,AZ,Pinal County,39,65,4671
+17,043,17,007,IL,Boone County,39,75,1972
+17,043,11,001,DC,District of Columbia,37,40,2285
+17,043,36,047,NY,Kings County,37,54,8779
+17,043,45,045,SC,Greenville County,37,68,4288
+17,043,51,059,VA,Fairfax County,36,78,4232
+17,043,17,141,IL,Ogle County,35,55,1959
+17,043,29,510,MO,St. Louis city,35,42,1811
+17,043,20,091,KS,Johnson County,34,77,4512
+17,043,42,003,PA,Allegheny County,34,71,6118
+17,043,08,069,CO,Larimer County,33,63,4487
+17,043,12,109,FL,St. Johns County,33,78,4741
+17,043,13,135,GA,Gwinnett County,33,61,2936
+17,043,19,163,IA,Scott County,33,48,2052
+17,043,42,101,PA,Philadelphia County,33,43,2109
+17,043,49,035,UT,Salt Lake County,33,61,2770
+17,043,55,101,WI,Racine County,33,67,2684
+17,043,12,069,FL,Lake County,32,56,3095
+17,043,39,061,OH,Hamilton County,32,57,5055
+17,043,41,051,OR,Multnomah County,32,44,2007
+17,043,12,105,FL,Polk County,30,60,2116
+17,043,21,111,KY,Jefferson County,30,53,2194
+17,043,06,071,CA,San Bernardino County,29,69,1481
+17,043,13,067,GA,Cobb County,29,63,6815
+17,043,12,015,FL,Charlotte County,28,46,2216
+17,043,12,031,FL,Duval County,28,44,2406
+17,043,12,083,FL,Marion County,28,46,1352
+17,043,12,119,FL,Sumter County,28,49,4109
+17,043,18,091,IN,LaPorte County,28,59,4334
+17,043,18,141,IN,St. Joseph County,28,52,2270
+17,043,26,139,MI,Ottawa County,28,64,5359
+17,043,47,157,TN,Shelby County,28,58,2472
+17,043,06,067,CA,Sacramento County,27,45,2335
+17,043,08,013,CO,Boulder County,27,47,2294
+17,043,18,157,IN,Tippecanoe County,27,51,1931
+17,043,24,031,MD,Montgomery County,27,51,3769
+17,043,25,025,MA,Suffolk County,27,30,1495
+17,043,29,183,MO,St. Charles County,27,43,2252
+17,043,41,067,OR,Washington County,27,40,2610
+17,043,13,089,GA,DeKalb County,26,51,1573
+17,043,17,085,IL,Jo Daviess County,26,40,3001
+17,043,19,103,IA,Johnson County,26,52,2590
+17,043,26,161,MI,Washtenaw County,26,39,2597
+17,043,34,023,NJ,Middlesex County,26,52,2191
+17,043,12,117,FL,Seminole County,25,49,2185
+17,043,17,167,IL,Sangamon County,25,32,2461
+17,043,26,077,MI,Kalamazoo County,25,37,2836
+17,043,45,051,SC,Horry County,25,33,1301
+17,043,47,065,TN,Hamilton County,25,77,3507
+17,043,47,105,TN,Loudon County,25,50,4410
+17,043,47,125,TN,Montgomery County,25,53,1928
+17,043,47,149,TN,Rutherford County,25,50,2573
+17,043,51,013,VA,Arlington County,25,33,2008
+17,043,15,003,HI,Honolulu County,24,45,1966
+17,043,18,003,IN,Allen County,24,43,2027
+17,043,31,055,NE,Douglas County,24,44,2402
+17,043,47,165,TN,Sumner County,24,39,2433
+17,043,06,013,CA,Contra Costa County,23,46,2841
+17,043,17,179,IL,Tazewell County,23,46,1505
+17,043,19,153,IA,Polk County,23,31,1432
+17,043,45,013,SC,Beaufort County,23,49,4708
+17,043,53,053,WA,Pierce County,23,43,2924
+17,043,29,019,MO,Boone County,22,26,899
+17,043,32,031,NV,Washoe County,22,32,1556
+17,043,47,189,TN,Wilson County,22,54,2621
+17,043,57,005,FR,Foreign - APO/FPO ZIPs,22,44,1660
+17,043,27,123,MN,Ramsey County,21,30,1496
+17,043,37,063,NC,Durham County,21,37,1952
+17,043,55,009,WI,Brown County,21,42,2075
+17,043,04,025,AZ,Yavapai County,20,34,1833
+17,043,08,001,CO,Adams County,20,39,1396
+17,043,26,159,MI,Van Buren County,20,39,5877
+17,043,35,001,NM,Bernalillo County,20,39,2150
+17,043,42,091,PA,Montgomery County,20,37,1658
+17,043,48,339,TX,Montgomery County,20,42,2817
+17,043,55,105,WI,Rock County,20,28,2321
+17,043,58,000,SS,Other flows - Same State,281,523,19524
+17,043,59,000,DS,Other flows - Different State,3689,6907,492186
+17,043,59,001,DS,Other flows - Northeast,510,916,110484
+17,043,59,003,DS,Other flows - Midwest,1152,2108,132072
+17,043,59,005,DS,Other flows - South,1488,2960,157407
+17,043,59,007,DS,Other flows - West,539,923,92223
+17,043,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,045,96,000,IL,Edgar County Total Migration-US and Foreign,335,653,14314
+17,045,97,000,IL,Edgar County Total Migration-US,335,653,14314
+17,045,97,001,IL,Edgar County Total Migration-Same State,175,343,6339
+17,045,97,003,IL,Edgar County Total Migration-Different State,160,310,7975
+17,045,17,045,IL,Edgar County Non-migrants,6356,13142,378951
+17,045,17,023,IL,Clark County,50,100,1762
+17,045,17,029,IL,Coles County,49,102,1380
+17,045,18,167,IN,Vigo County,48,88,2149
+17,045,58,000,SS,Other flows - Same State,76,141,3197
+17,045,59,000,DS,Other flows - Different State,112,222,5826
+17,045,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,045,59,003,DS,Other flows - Midwest,65,131,2801
+17,045,59,005,DS,Other flows - South,47,91,3024
+17,045,59,007,DS,Other flows - West,-1,-1,-1
+17,047,96,000,IL,Edwards County Total Migration-US and Foreign,151,283,5170
+17,047,97,000,IL,Edwards County Total Migration-US,151,283,5170
+17,047,97,001,IL,Edwards County Total Migration-Same State,121,226,4161
+17,047,97,003,IL,Edwards County Total Migration-Different State,30,57,1009
+17,047,17,047,IL,Edwards County Non-migrants,2271,5072,136157
+17,047,17,185,IL,Wabash County,26,46,954
+17,047,17,191,IL,Wayne County,25,48,703
+17,047,17,159,IL,Richland County,20,30,611
+17,047,17,193,IL,White County,20,48,865
+17,047,58,000,SS,Other flows - Same State,30,54,1027
+17,047,59,000,DS,Other flows - Different State,30,57,1009
+17,047,59,003,DS,Other flows - Midwest,30,57,1009
+17,047,59,005,DS,Other flows - South,-1,-1,-1
+17,047,59,007,DS,Other flows - West,-1,-1,-1
+17,049,96,000,IL,Effingham County Total Migration-US and Foreign,745,1361,35829
+17,049,97,000,IL,Effingham County Total Migration-US,745,1361,35829
+17,049,97,001,IL,Effingham County Total Migration-Same State,489,895,21949
+17,049,97,003,IL,Effingham County Total Migration-Different State,256,466,13880
+17,049,17,049,IL,Effingham County Non-migrants,13832,30242,1105500
+17,049,17,051,IL,Fayette County,76,153,2792
+17,049,17,173,IL,Shelby County,57,105,2591
+17,049,17,029,IL,Coles County,52,91,2190
+17,049,17,035,IL,Cumberland County,42,69,1939
+17,049,17,079,IL,Jasper County,34,56,1255
+17,049,17,025,IL,Clay County,31,62,1693
+17,049,17,119,IL,Madison County,20,34,1573
+17,049,58,000,SS,Other flows - Same State,177,325,7916
+17,049,59,000,DS,Other flows - Different State,256,466,13880
+17,049,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,049,59,003,DS,Other flows - Midwest,103,179,5665
+17,049,59,005,DS,Other flows - South,118,236,5903
+17,049,59,007,DS,Other flows - West,35,51,2312
+17,051,96,000,IL,Fayette County Total Migration-US and Foreign,393,728,15227
+17,051,97,000,IL,Fayette County Total Migration-US,393,728,15227
+17,051,97,001,IL,Fayette County Total Migration-Same State,290,543,10577
+17,051,97,003,IL,Fayette County Total Migration-Different State,103,185,4650
+17,051,17,051,IL,Fayette County Non-migrants,7177,15762,419716
+17,051,17,049,IL,Effingham County,74,133,2448
+17,051,17,121,IL,Marion County,36,85,1055
+17,051,17,119,IL,Madison County,22,37,1468
+17,051,17,173,IL,Shelby County,22,48,891
+17,051,17,005,IL,Bond County,21,35,731
+17,051,58,000,SS,Other flows - Same State,115,205,3984
+17,051,59,000,DS,Other flows - Different State,103,185,4650
+17,051,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,051,59,003,DS,Other flows - Midwest,53,93,2263
+17,051,59,005,DS,Other flows - South,50,92,2387
+17,051,59,007,DS,Other flows - West,-1,-1,-1
+17,051,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,053,96,000,IL,Ford County Total Migration-US and Foreign,391,711,20239
+17,053,97,000,IL,Ford County Total Migration-US,391,711,20239
+17,053,97,001,IL,Ford County Total Migration-Same State,299,567,15071
+17,053,97,003,IL,Ford County Total Migration-Different State,92,144,5168
+17,053,17,053,IL,Ford County Non-migrants,5043,10887,336818
+17,053,17,019,IL,Champaign County,109,210,4394
+17,053,17,075,IL,Iroquois County,48,98,3766
+17,053,17,113,IL,McLean County,27,48,1611
+17,053,17,105,IL,Livingston County,20,37,943
+17,053,58,000,SS,Other flows - Same State,95,174,4357
+17,053,59,000,DS,Other flows - Different State,92,144,5168
+17,053,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,053,59,003,DS,Other flows - Midwest,21,32,1118
+17,053,59,005,DS,Other flows - South,48,81,3163
+17,053,59,007,DS,Other flows - West,23,31,887
+17,053,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,055,96,000,IL,Franklin County Total Migration-US and Foreign,863,1657,36477
+17,055,97,000,IL,Franklin County Total Migration-US,863,1657,36477
+17,055,97,001,IL,Franklin County Total Migration-Same State,608,1160,25490
+17,055,97,003,IL,Franklin County Total Migration-Different State,255,497,10987
+17,055,17,055,IL,Franklin County Non-migrants,12866,27653,711890
+17,055,17,199,IL,Williamson County,246,465,10785
+17,055,17,081,IL,Jefferson County,77,137,3354
+17,055,17,077,IL,Jackson County,58,99,1816
+17,055,17,165,IL,Saline County,37,80,1603
+17,055,17,145,IL,Perry County,31,90,1601
+17,055,17,065,IL,Hamilton County,21,38,784
+17,055,58,000,SS,Other flows - Same State,138,251,5547
+17,055,59,000,DS,Other flows - Different State,255,497,10987
+17,055,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,055,59,003,DS,Other flows - Midwest,96,206,3787
+17,055,59,005,DS,Other flows - South,120,232,5907
+17,055,59,007,DS,Other flows - West,39,59,1293
+17,055,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,057,96,000,IL,Fulton County Total Migration-US and Foreign,644,1178,29704
+17,057,97,000,IL,Fulton County Total Migration-US,644,1178,29704
+17,057,97,001,IL,Fulton County Total Migration-Same State,453,840,19309
+17,057,97,003,IL,Fulton County Total Migration-Different State,191,338,10395
+17,057,17,057,IL,Fulton County Non-migrants,12279,25632,719041
+17,057,17,143,IL,Peoria County,119,228,5278
+17,057,17,179,IL,Tazewell County,79,130,3289
+17,057,17,109,IL,McDonough County,71,125,2956
+17,057,17,095,IL,Knox County,34,57,1662
+17,057,17,125,IL,Mason County,28,51,972
+17,057,58,000,SS,Other flows - Same State,122,249,5153
+17,057,59,000,DS,Other flows - Different State,191,338,10395
+17,057,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,057,59,003,DS,Other flows - Midwest,76,137,3803
+17,057,59,005,DS,Other flows - South,88,156,4750
+17,057,59,007,DS,Other flows - West,27,45,1842
+17,057,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,059,96,000,IL,Gallatin County Total Migration-US and Foreign,97,174,4896
+17,059,97,000,IL,Gallatin County Total Migration-US,97,174,4896
+17,059,97,001,IL,Gallatin County Total Migration-Same State,73,133,3636
+17,059,97,003,IL,Gallatin County Total Migration-Different State,24,41,1260
+17,059,17,059,IL,Gallatin County Non-migrants,1731,3773,105666
+17,059,17,165,IL,Saline County,32,57,1538
+17,059,58,000,SS,Other flows - Same State,41,76,2097
+17,059,59,000,DS,Other flows - Different State,24,41,1260
+17,059,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,059,59,005,DS,Other flows - South,24,41,1260
+17,059,59,007,DS,Other flows - West,-1,-1,-1
+17,059,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,061,96,000,IL,Greene County Total Migration-US and Foreign,284,552,12988
+17,061,97,000,IL,Greene County Total Migration-US,284,552,12988
+17,061,97,001,IL,Greene County Total Migration-Same State,220,423,9425
+17,061,97,003,IL,Greene County Total Migration-Different State,64,129,3564
+17,061,17,061,IL,Greene County Non-migrants,4445,9636,249759
+17,061,17,137,IL,Morgan County,56,107,2452
+17,061,17,083,IL,Jersey County,48,101,2267
+17,061,17,119,IL,Madison County,32,59,1209
+17,061,17,117,IL,Macoupin County,23,45,952
+17,061,58,000,SS,Other flows - Same State,61,111,2545
+17,061,59,000,DS,Other flows - Different State,64,129,3564
+17,061,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,061,59,003,DS,Other flows - Midwest,38,72,2342
+17,061,59,005,DS,Other flows - South,26,57,1222
+17,061,59,007,DS,Other flows - West,-1,-1,-1
+17,061,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,063,96,000,IL,Grundy County Total Migration-US and Foreign,1653,3205,100382
+17,063,97,000,IL,Grundy County Total Migration-US,1653,3205,100382
+17,063,97,001,IL,Grundy County Total Migration-Same State,1192,2276,67186
+17,063,97,003,IL,Grundy County Total Migration-Different State,461,929,33196
+17,063,17,063,IL,Grundy County Non-migrants,19427,43724,1663663
+17,063,17,197,IL,Will County,575,1123,33222
+17,063,17,099,IL,LaSalle County,142,288,7455
+17,063,17,031,IL,Cook County,110,185,5947
+17,063,17,093,IL,Kendall County,78,179,4347
+17,063,17,105,IL,Livingston County,60,104,2680
+17,063,17,091,IL,Kankakee County,48,85,2323
+17,063,17,043,IL,DuPage County,46,74,2506
+17,063,17,089,IL,Kane County,21,34,1575
+17,063,17,113,IL,McLean County,21,32,1563
+17,063,58,000,SS,Other flows - Same State,91,172,5567
+17,063,59,000,DS,Other flows - Different State,461,929,33196
+17,063,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,063,59,003,DS,Other flows - Midwest,151,282,10063
+17,063,59,005,DS,Other flows - South,234,514,18234
+17,063,59,007,DS,Other flows - West,76,133,4900
+17,063,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,065,96,000,IL,Hamilton County Total Migration-US and Foreign,143,305,6376
+17,065,97,000,IL,Hamilton County Total Migration-US,143,305,6376
+17,065,97,001,IL,Hamilton County Total Migration-Same State,116,249,4935
+17,065,97,003,IL,Hamilton County Total Migration-Different State,27,56,1441
+17,065,17,065,IL,Hamilton County Non-migrants,2892,6382,168907
+17,065,17,081,IL,Jefferson County,24,42,1003
+17,065,17,055,IL,Franklin County,23,47,1226
+17,065,17,193,IL,White County,21,66,797
+17,065,58,000,SS,Other flows - Same State,48,94,1909
+17,065,59,000,DS,Other flows - Different State,27,56,1441
+17,065,59,003,DS,Other flows - Midwest,27,56,1441
+17,065,59,005,DS,Other flows - South,-1,-1,-1
+17,065,59,007,DS,Other flows - West,-1,-1,-1
+17,065,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,067,96,000,IL,Hancock County Total Migration-US and Foreign,471,856,23130
+17,067,97,000,IL,Hancock County Total Migration-US,471,856,23130
+17,067,97,001,IL,Hancock County Total Migration-Same State,180,319,8622
+17,067,97,003,IL,Hancock County Total Migration-Different State,291,537,14508
+17,067,17,067,IL,Hancock County Non-migrants,6755,14395,424849
+17,067,19,111,IA,Lee County,88,172,3313
+17,067,17,001,IL,Adams County,63,109,3549
+17,067,17,109,IL,McDonough County,39,65,1363
+17,067,19,057,IA,Des Moines County,20,34,877
+17,067,58,000,SS,Other flows - Same State,78,145,3710
+17,067,59,000,DS,Other flows - Different State,183,331,10318
+17,067,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,067,59,003,DS,Other flows - Midwest,100,173,4439
+17,067,59,005,DS,Other flows - South,45,75,3846
+17,067,59,007,DS,Other flows - West,38,83,2033
+17,067,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,069,96,000,IL,Hardin County Total Migration-US and Foreign,45,91,1538
+17,069,97,000,IL,Hardin County Total Migration-US,45,91,1538
+17,069,97,001,IL,Hardin County Total Migration-Same State,45,91,1538
+17,069,17,069,IL,Hardin County Non-migrants,1204,2537,65338
+17,069,58,000,SS,Other flows - Same State,45,91,1538
+17,069,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,069,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,069,59,005,DS,Other flows - South,-1,-1,-1
+17,071,96,000,IL,Henderson County Total Migration-US and Foreign,158,310,7180
+17,071,97,000,IL,Henderson County Total Migration-US,158,310,7180
+17,071,97,001,IL,Henderson County Total Migration-Same State,72,153,3200
+17,071,97,003,IL,Henderson County Total Migration-Different State,86,157,3979
+17,071,17,071,IL,Henderson County Non-migrants,2518,5110,140414
+17,071,19,057,IA,Des Moines County,49,81,2051
+17,071,17,187,IL,Warren County,28,68,1287
+17,071,58,000,SS,Other flows - Same State,44,85,1913
+17,071,59,000,DS,Other flows - Different State,37,76,1929
+17,071,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,071,59,003,DS,Other flows - Midwest,37,76,1929
+17,071,59,005,DS,Other flows - South,-1,-1,-1
+17,071,59,007,DS,Other flows - West,-1,-1,-1
+17,071,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,073,96,000,IL,Henry County Total Migration-US and Foreign,1142,2119,63941
+17,073,97,000,IL,Henry County Total Migration-US,1142,2119,63941
+17,073,97,001,IL,Henry County Total Migration-Same State,675,1262,32020
+17,073,97,003,IL,Henry County Total Migration-Different State,467,857,31921
+17,073,17,073,IL,Henry County Non-migrants,19025,41220,1326548
+17,073,17,161,IL,Rock Island County,290,547,14665
+17,073,19,163,IA,Scott County,100,180,5406
+17,073,17,095,IL,Knox County,57,105,3338
+17,073,17,011,IL,Bureau County,42,72,1948
+17,073,17,175,IL,Stark County,40,101,1414
+17,073,17,131,IL,Mercer County,29,62,1792
+17,073,17,143,IL,Peoria County,27,45,990
+17,073,17,195,IL,Whiteside County,23,41,1841
+17,073,17,031,IL,Cook County,21,37,533
+17,073,17,179,IL,Tazewell County,20,37,573
+17,073,58,000,SS,Other flows - Same State,126,215,4925
+17,073,59,000,DS,Other flows - Different State,367,677,26516
+17,073,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,073,59,003,DS,Other flows - Midwest,150,291,8057
+17,073,59,005,DS,Other flows - South,154,283,15776
+17,073,59,007,DS,Other flows - West,63,103,2682
+17,073,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,075,96,000,IL,Iroquois County Total Migration-US and Foreign,628,1169,33776
+17,075,97,000,IL,Iroquois County Total Migration-US,628,1169,33776
+17,075,97,001,IL,Iroquois County Total Migration-Same State,448,817,20596
+17,075,97,003,IL,Iroquois County Total Migration-Different State,180,352,13180
+17,075,17,075,IL,Iroquois County Non-migrants,10401,22430,664983
+17,075,17,091,IL,Kankakee County,177,308,7751
+17,075,17,019,IL,Champaign County,60,96,2772
+17,075,17,183,IL,Vermilion County,43,84,1864
+17,075,17,053,IL,Ford County,42,106,1492
+17,075,17,031,IL,Cook County,20,37,963
+17,075,58,000,SS,Other flows - Same State,106,186,5755
+17,075,59,000,DS,Other flows - Different State,180,352,13180
+17,075,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,075,59,003,DS,Other flows - Midwest,75,151,7619
+17,075,59,005,DS,Other flows - South,83,165,4700
+17,075,59,007,DS,Other flows - West,22,36,861
+17,075,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,077,96,000,IL,Jackson County Total Migration-US and Foreign,1884,3093,83458
+17,077,97,000,IL,Jackson County Total Migration-US,1884,3093,83458
+17,077,97,001,IL,Jackson County Total Migration-Same State,1009,1704,39476
+17,077,97,003,IL,Jackson County Total Migration-Different State,875,1389,43983
+17,077,17,077,IL,Jackson County Non-migrants,16619,33774,1065240
+17,077,17,199,IL,Williamson County,295,541,13415
+17,077,17,031,IL,Cook County,113,167,2584
+17,077,17,145,IL,Perry County,60,129,2244
+17,077,17,055,IL,Franklin County,51,84,2228
+17,077,17,157,IL,Randolph County,49,89,1584
+17,077,17,181,IL,Union County,46,89,1917
+17,077,17,163,IL,St. Clair County,40,56,1735
+17,077,29,189,MO,St. Louis County,39,67,2619
+17,077,17,019,IL,Champaign County,37,67,1732
+17,077,17,167,IL,Sangamon County,26,30,718
+17,077,29,510,MO,St. Louis city,26,30,750
+17,077,29,031,MO,Cape Girardeau County,24,36,620
+17,077,17,043,IL,DuPage County,23,39,2329
+17,077,17,119,IL,Madison County,22,31,489
+17,077,58,000,SS,Other flows - Same State,247,382,8500
+17,077,59,000,DS,Other flows - Different State,786,1256,39994
+17,077,59,001,DS,Other flows - Northeast,57,75,1759
+17,077,59,003,DS,Other flows - Midwest,250,426,10719
+17,077,59,005,DS,Other flows - South,348,553,21373
+17,077,59,007,DS,Other flows - West,131,202,6143
+17,077,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,079,96,000,IL,Jasper County Total Migration-US and Foreign,209,380,8852
+17,079,97,000,IL,Jasper County Total Migration-US,209,380,8852
+17,079,97,001,IL,Jasper County Total Migration-Same State,176,331,7746
+17,079,97,003,IL,Jasper County Total Migration-Different State,33,49,1106
+17,079,17,079,IL,Jasper County Non-migrants,3703,8198,236471
+17,079,17,049,IL,Effingham County,54,95,2044
+17,079,17,159,IL,Richland County,24,50,1042
+17,079,17,033,IL,Crawford County,21,48,1025
+17,079,58,000,SS,Other flows - Same State,77,138,3635
+17,079,59,000,DS,Other flows - Different State,33,49,1106
+17,079,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,079,59,003,DS,Other flows - Midwest,33,49,1106
+17,079,59,005,DS,Other flows - South,-1,-1,-1
+17,079,59,007,DS,Other flows - West,-1,-1,-1
+17,079,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,081,96,000,IL,Jefferson County Total Migration-US and Foreign,775,1501,40298
+17,081,97,000,IL,Jefferson County Total Migration-US,775,1501,40298
+17,081,97,001,IL,Jefferson County Total Migration-Same State,491,962,20750
+17,081,97,003,IL,Jefferson County Total Migration-Different State,284,539,19549
+17,081,17,081,IL,Jefferson County Non-migrants,13085,28247,784854
+17,081,17,121,IL,Marion County,103,221,3516
+17,081,17,055,IL,Franklin County,66,139,2599
+17,081,17,189,IL,Washington County,45,90,1711
+17,081,17,199,IL,Williamson County,30,52,1140
+17,081,17,163,IL,St. Clair County,27,52,2229
+17,081,17,065,IL,Hamilton County,25,52,789
+17,081,17,191,IL,Wayne County,25,51,861
+17,081,17,119,IL,Madison County,21,28,643
+17,081,58,000,SS,Other flows - Same State,149,277,7262
+17,081,59,000,DS,Other flows - Different State,284,539,19549
+17,081,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,081,59,003,DS,Other flows - Midwest,110,202,5515
+17,081,59,005,DS,Other flows - South,135,264,11656
+17,081,59,007,DS,Other flows - West,39,73,2379
+17,081,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,083,96,000,IL,Jersey County Total Migration-US and Foreign,572,1051,31226
+17,083,97,000,IL,Jersey County Total Migration-US,572,1051,31226
+17,083,97,001,IL,Jersey County Total Migration-Same State,382,712,19190
+17,083,97,003,IL,Jersey County Total Migration-Different State,190,339,12036
+17,083,17,083,IL,Jersey County Non-migrants,8031,17328,544828
+17,083,17,119,IL,Madison County,231,401,11404
+17,083,17,117,IL,Macoupin County,63,128,3443
+17,083,17,061,IL,Greene County,29,61,1307
+17,083,29,189,MO,St. Louis County,24,30,1061
+17,083,58,000,SS,Other flows - Same State,59,122,3036
+17,083,59,000,DS,Other flows - Different State,166,309,10975
+17,083,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,083,59,003,DS,Other flows - Midwest,87,158,7041
+17,083,59,005,DS,Other flows - South,48,106,2515
+17,083,59,007,DS,Other flows - West,31,45,1419
+17,083,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,085,96,000,IL,Jo Daviess County Total Migration-US and Foreign,534,908,32072
+17,085,97,000,IL,Jo Daviess County Total Migration-US,534,908,32072
+17,085,97,001,IL,Jo Daviess County Total Migration-Same State,155,236,9167
+17,085,97,003,IL,Jo Daviess County Total Migration-Different State,379,672,22905
+17,085,17,085,IL,Jo Daviess County Non-migrants,9187,18631,632320
+17,085,19,061,IA,Dubuque County,129,217,8763
+17,085,17,177,IL,Stephenson County,49,76,1728
+17,085,55,043,WI,Grant County,34,76,1482
+17,085,17,015,IL,Carroll County,22,33,869
+17,085,17,031,IL,Cook County,22,34,1056
+17,085,58,000,SS,Other flows - Same State,62,93,5515
+17,085,59,000,DS,Other flows - Different State,216,379,12660
+17,085,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,085,59,003,DS,Other flows - Midwest,121,213,5723
+17,085,59,005,DS,Other flows - South,64,115,4740
+17,085,59,007,DS,Other flows - West,31,51,2198
+17,085,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,087,96,000,IL,Johnson County Total Migration-US and Foreign,277,565,11805
+17,087,97,000,IL,Johnson County Total Migration-US,277,565,11805
+17,087,97,001,IL,Johnson County Total Migration-Same State,202,405,8638
+17,087,97,003,IL,Johnson County Total Migration-Different State,75,160,3167
+17,087,17,087,IL,Johnson County Non-migrants,3917,8650,239004
+17,087,17,199,IL,Williamson County,83,157,3788
+17,087,58,000,SS,Other flows - Same State,119,248,4849
+17,087,59,000,DS,Other flows - Different State,75,160,3167
+17,087,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,087,59,003,DS,Other flows - Midwest,27,42,1315
+17,087,59,005,DS,Other flows - South,48,118,1852
+17,087,59,007,DS,Other flows - West,-1,-1,-1
+17,087,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,089,96,000,IL,Kane County Total Migration-US and Foreign,14721,28237,1297666
+17,089,97,000,IL,Kane County Total Migration-US,14694,28180,1296565
+17,089,97,001,IL,Kane County Total Migration-Same State,9480,17959,607376
+17,089,97,003,IL,Kane County Total Migration-Different State,5214,10221,689190
+17,089,98,000,IL,Kane County Total Migration-Foreign,27,57,1100
+17,089,17,089,IL,Kane County Non-migrants,189548,436165,17561730
+17,089,17,031,IL,Cook County,2789,4849,171114
+17,089,17,043,IL,DuPage County,1932,3453,150771
+17,089,17,111,IL,McHenry County,1305,2636,86213
+17,089,17,093,IL,Kendall County,1178,2539,67646
+17,089,17,037,IL,DeKalb County,662,1312,35604
+17,089,17,197,IL,Will County,459,990,28369
+17,089,17,097,IL,Lake County,297,542,24365
+17,089,04,013,AZ,Maricopa County,294,591,38547
+17,089,17,201,IL,Winnebago County,202,398,8194
+17,089,17,007,IL,Boone County,117,265,5723
+17,089,17,099,IL,LaSalle County,107,199,4771
+17,089,12,071,FL,Lee County,101,192,17112
+17,089,06,037,CA,Los Angeles County,70,91,3675
+17,089,12,021,FL,Collier County,61,130,41461
+17,089,55,127,WI,Walworth County,59,111,8766
+17,089,32,003,NV,Clark County,58,105,3332
+17,089,48,201,TX,Harris County,58,99,4029
+17,089,18,089,IN,Lake County,53,118,3486
+17,089,55,025,WI,Dane County,53,92,3887
+17,089,55,079,WI,Milwaukee County,52,99,3279
+17,089,12,103,FL,Pinellas County,51,97,7436
+17,089,12,115,FL,Sarasota County,51,114,11228
+17,089,06,073,CA,San Diego County,49,87,2263
+17,089,48,121,TX,Denton County,47,111,4881
+17,089,48,029,TX,Bexar County,44,82,2620
+17,089,17,141,IL,Ogle County,41,88,2506
+17,089,08,031,CO,Denver County,40,48,2468
+17,089,12,081,FL,Manatee County,40,78,5231
+17,089,48,439,TX,Tarrant County,40,116,2643
+17,089,04,019,AZ,Pima County,39,75,3667
+17,089,12,057,FL,Hillsborough County,39,77,3453
+17,089,12,095,FL,Orange County,39,75,3692
+17,089,55,059,WI,Kenosha County,39,64,2577
+17,089,04,021,AZ,Pinal County,37,69,4961
+17,089,47,037,TN,Davidson County,36,58,2506
+17,089,48,085,TX,Collin County,36,97,3345
+17,089,18,097,IN,Marion County,35,56,2110
+17,089,48,113,TX,Dallas County,34,74,2748
+17,089,55,133,WI,Waukesha County,34,59,3723
+17,089,18,057,IN,Hamilton County,33,83,5147
+17,089,08,041,CO,El Paso County,32,62,2491
+17,089,48,453,TX,Travis County,32,58,1766
+17,089,08,059,CO,Jefferson County,31,46,3934
+17,089,48,491,TX,Williamson County,29,62,2926
+17,089,12,105,FL,Polk County,28,60,1490
+17,089,17,019,IL,Champaign County,28,45,1268
+17,089,06,059,CA,Orange County,27,38,1663
+17,089,06,065,CA,Riverside County,27,63,2813
+17,089,12,101,FL,Pasco County,27,54,2240
+17,089,17,143,IL,Peoria County,27,52,1372
+17,089,29,189,MO,St. Louis County,27,57,2486
+17,089,37,183,NC,Wake County,26,60,3757
+17,089,47,187,TN,Williamson County,26,63,8084
+17,089,53,033,WA,King County,26,47,3113
+17,089,12,015,FL,Charlotte County,25,50,2147
+17,089,12,099,FL,Palm Beach County,25,46,5676
+17,089,17,063,IL,Grundy County,25,43,847
+17,089,17,113,IL,McLean County,25,36,1266
+17,089,37,119,NC,Mecklenburg County,25,43,3069
+17,089,12,083,FL,Marion County,24,47,1439
+17,089,27,053,MN,Hennepin County,24,58,2954
+17,089,12,069,FL,Lake County,23,41,2398
+17,089,17,103,IL,Lee County,23,45,1724
+17,089,18,127,IN,Porter County,23,55,3236
+17,089,26,081,MI,Kent County,22,63,1286
+17,089,47,149,TN,Rutherford County,22,46,2350
+17,089,08,005,CO,Arapahoe County,21,34,1245
+17,089,08,035,CO,Douglas County,21,60,6341
+17,089,45,045,SC,Greenville County,21,62,2881
+17,089,12,009,FL,Brevard County,20,35,1998
+17,089,12,011,FL,Broward County,20,37,1324
+17,089,12,097,FL,Osceola County,20,34,1521
+17,089,39,049,OH,Franklin County,20,27,1521
+17,089,58,000,SS,Other flows - Same State,263,467,15623
+17,089,59,000,DS,Other flows - Different State,2898,5679,355130
+17,089,59,001,DS,Other flows - Northeast,246,414,26208
+17,089,59,003,DS,Other flows - Midwest,933,1762,81643
+17,089,59,005,DS,Other flows - South,1253,2643,145942
+17,089,59,007,DS,Other flows - West,466,860,101337
+17,089,57,009,FR,Foreign - Other flows,27,57,1100
+17,091,96,000,IL,Kankakee County Total Migration-US and Foreign,2258,4155,125946
+17,091,97,000,IL,Kankakee County Total Migration-US,2258,4155,125946
+17,091,97,001,IL,Kankakee County Total Migration-Same State,1173,2052,56903
+17,091,97,003,IL,Kankakee County Total Migration-Different State,1085,2103,69044
+17,091,17,091,IL,Kankakee County Non-migrants,39638,84882,2648510
+17,091,17,197,IL,Will County,296,547,16188
+17,091,17,031,IL,Cook County,286,487,12602
+17,091,17,075,IL,Iroquois County,187,370,9051
+17,091,18,089,IN,Lake County,81,155,5012
+17,091,17,043,IL,DuPage County,55,70,2820
+17,091,17,019,IL,Champaign County,43,67,1634
+17,091,17,063,IL,Grundy County,41,64,2089
+17,091,04,013,AZ,Maricopa County,39,90,2164
+17,091,17,105,IL,Livingston County,26,43,963
+17,091,17,113,IL,McLean County,26,42,1287
+17,091,18,097,IN,Marion County,21,42,502
+17,091,17,167,IL,Sangamon County,20,25,336
+17,091,58,000,SS,Other flows - Same State,193,337,9932
+17,091,59,000,DS,Other flows - Different State,944,1816,61366
+17,091,59,001,DS,Other flows - Northeast,34,63,2687
+17,091,59,003,DS,Other flows - Midwest,319,607,17373
+17,091,59,005,DS,Other flows - South,459,927,34805
+17,091,59,007,DS,Other flows - West,132,219,6500
+17,091,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,093,96,000,IL,Kendall County Total Migration-US and Foreign,4390,8760,309843
+17,093,97,000,IL,Kendall County Total Migration-US,4390,8760,309843
+17,093,97,001,IL,Kendall County Total Migration-Same State,3008,5814,192812
+17,093,97,003,IL,Kendall County Total Migration-Different State,1382,2946,117030
+17,093,17,093,IL,Kendall County Non-migrants,44871,110974,4084824
+17,093,17,089,IL,Kane County,825,1584,47180
+17,093,17,197,IL,Will County,582,1295,44368
+17,093,17,043,IL,DuPage County,536,955,33874
+17,093,17,031,IL,Cook County,325,558,19505
+17,093,17,037,IL,DeKalb County,201,374,10476
+17,093,17,099,IL,LaSalle County,198,383,12673
+17,093,17,063,IL,Grundy County,90,195,7359
+17,093,04,013,AZ,Maricopa County,86,181,8114
+17,093,17,097,IL,Lake County,27,54,2347
+17,093,17,111,IL,McHenry County,27,60,2137
+17,093,17,113,IL,McLean County,27,42,1939
+17,093,12,057,FL,Hillsborough County,23,48,2507
+17,093,12,071,FL,Lee County,21,45,2060
+17,093,32,003,NV,Clark County,21,30,1378
+17,093,18,089,IN,Lake County,20,55,1733
+17,093,18,127,IN,Porter County,20,42,1198
+17,093,58,000,SS,Other flows - Same State,170,314,10954
+17,093,59,000,DS,Other flows - Different State,1191,2545,100039
+17,093,59,001,DS,Other flows - Northeast,48,90,3023
+17,093,59,003,DS,Other flows - Midwest,315,688,28898
+17,093,59,005,DS,Other flows - South,626,1372,52322
+17,093,59,007,DS,Other flows - West,202,395,15797
+17,093,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,095,96,000,IL,Knox County Total Migration-US and Foreign,1139,2044,52922
+17,095,97,000,IL,Knox County Total Migration-US,1139,2044,52922
+17,095,97,001,IL,Knox County Total Migration-Same State,672,1209,29678
+17,095,97,003,IL,Knox County Total Migration-Different State,467,835,23244
+17,095,17,095,IL,Knox County Non-migrants,18417,37002,1103027
+17,095,17,187,IL,Warren County,123,237,4727
+17,095,17,143,IL,Peoria County,110,183,5944
+17,095,17,073,IL,Henry County,65,126,3011
+17,095,17,031,IL,Cook County,50,83,1636
+17,095,17,161,IL,Rock Island County,44,81,1766
+17,095,17,179,IL,Tazewell County,41,58,1544
+17,095,17,057,IL,Fulton County,36,65,1389
+17,095,17,131,IL,Mercer County,27,52,1108
+17,095,17,113,IL,McLean County,22,43,1153
+17,095,17,109,IL,McDonough County,21,35,663
+17,095,58,000,SS,Other flows - Same State,133,246,6737
+17,095,59,000,DS,Other flows - Different State,467,835,23244
+17,095,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,095,59,003,DS,Other flows - Midwest,207,365,10754
+17,095,59,005,DS,Other flows - South,164,313,8766
+17,095,59,007,DS,Other flows - West,96,157,3725
+17,095,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,097,96,000,IL,Lake County Total Migration-US and Foreign,18348,33388,2537169
+17,097,97,000,IL,Lake County Total Migration-US,18211,33163,2531497
+17,097,97,001,IL,Lake County Total Migration-Same State,7790,13027,873497
+17,097,97,003,IL,Lake County Total Migration-Different State,10421,20136,1658001
+17,097,98,000,IL,Lake County Total Migration-Foreign,137,225,5672
+17,097,17,097,IL,Lake County Non-migrants,260790,595842,35968542
+17,097,17,031,IL,Cook County,4938,7826,676399
+17,097,17,111,IL,McHenry County,1520,2859,98285
+17,097,55,059,WI,Kenosha County,1100,1943,74052
+17,097,04,013,AZ,Maricopa County,432,814,101301
+17,097,17,043,IL,DuPage County,412,712,31483
+17,097,17,089,IL,Kane County,291,488,22812
+17,097,06,073,CA,San Diego County,259,499,28042
+17,097,55,079,WI,Milwaukee County,200,316,12727
+17,097,55,101,WI,Racine County,198,342,11252
+17,097,06,037,CA,Los Angeles County,172,261,17971
+17,097,55,127,WI,Walworth County,158,278,18349
+17,097,25,017,MA,Middlesex County,155,339,39445
+17,097,17,197,IL,Will County,144,267,13173
+17,097,12,071,FL,Lee County,140,249,63054
+17,097,12,021,FL,Collier County,119,219,64749
+17,097,57,005,FR,Foreign - APO/FPO ZIPs,115,187,4473
+17,097,12,099,FL,Palm Beach County,108,194,30607
+17,097,32,003,NV,Clark County,97,195,16766
+17,097,55,025,WI,Dane County,94,142,6948
+17,097,12,103,FL,Pinellas County,91,157,15158
+17,097,53,033,WA,King County,89,166,14811
+17,097,55,133,WI,Waukesha County,89,160,10270
+17,097,17,201,IL,Winnebago County,84,164,4604
+17,097,48,453,TX,Travis County,84,193,17557
+17,097,08,031,CO,Denver County,82,98,6947
+17,097,12,057,FL,Hillsborough County,82,172,8733
+17,097,06,059,CA,Orange County,79,180,10804
+17,097,12,115,FL,Sarasota County,79,149,26382
+17,097,48,085,TX,Collin County,76,168,8814
+17,097,36,061,NY,New York County,72,87,12459
+17,097,48,029,TX,Bexar County,71,158,5172
+17,097,48,201,TX,Harris County,71,160,6570
+17,097,12,011,FL,Broward County,66,168,8478
+17,097,12,031,FL,Duval County,65,155,4196
+17,097,27,053,MN,Hennepin County,62,99,7741
+17,097,12,081,FL,Manatee County,61,107,10756
+17,097,48,113,TX,Dallas County,61,101,9383
+17,097,12,095,FL,Orange County,58,127,8313
+17,097,37,183,NC,Wake County,57,138,14472
+17,097,06,065,CA,Riverside County,53,107,6193
+17,097,51,710,VA,Norfolk city,53,96,3198
+17,097,18,057,IN,Hamilton County,51,117,7004
+17,097,12,086,FL,Miami-Dade County,50,100,7983
+17,097,48,439,TX,Tarrant County,50,124,10235
+17,097,06,085,CA,Santa Clara County,49,115,8835
+17,097,18,089,IN,Lake County,49,95,3050
+17,097,18,097,IN,Marion County,49,71,3099
+17,097,51,810,VA,Virginia Beach city,47,128,2484
+17,097,04,019,AZ,Pima County,45,87,5583
+17,097,17,037,IL,DeKalb County,43,70,1586
+17,097,26,125,MI,Oakland County,43,82,5956
+17,097,48,121,TX,Denton County,42,104,6035
+17,097,47,037,TN,Davidson County,41,68,4430
+17,097,29,189,MO,St. Louis County,40,75,4961
+17,097,08,041,CO,El Paso County,38,60,2484
+17,097,26,163,MI,Wayne County,38,76,1782
+17,097,39,049,OH,Franklin County,38,63,7034
+17,097,04,021,AZ,Pinal County,37,70,3946
+17,097,12,101,FL,Pasco County,37,77,2773
+17,097,06,075,CA,San Francisco County,36,40,2852
+17,097,36,047,NY,Kings County,36,40,1972
+17,097,37,119,NC,Mecklenburg County,36,88,4798
+17,097,47,187,TN,Williamson County,36,95,6121
+17,097,08,059,CO,Jefferson County,34,67,3779
+17,097,17,113,IL,McLean County,34,49,2363
+17,097,06,001,CA,Alameda County,33,76,4029
+17,097,17,019,IL,Champaign County,32,49,985
+17,097,08,035,CO,Douglas County,31,66,4162
+17,097,12,009,FL,Brevard County,30,59,4249
+17,097,49,035,UT,Salt Lake County,30,51,2186
+17,097,55,029,WI,Door County,30,56,4345
+17,097,47,157,TN,Shelby County,29,63,2160
+17,097,08,013,CO,Boulder County,28,51,9022
+17,097,13,121,GA,Fulton County,28,75,4719
+17,097,13,135,GA,Gwinnett County,28,59,2015
+17,097,45,013,SC,Beaufort County,28,54,7146
+17,097,06,071,CA,San Bernardino County,27,46,1349
+17,097,19,153,IA,Polk County,27,47,2634
+17,097,26,081,MI,Kent County,27,49,2845
+17,097,47,093,TN,Knox County,27,56,3487
+17,097,51,550,VA,Chesapeake city,27,64,1628
+17,097,08,005,CO,Arapahoe County,26,39,2221
+17,097,18,127,IN,Porter County,26,66,3565
+17,097,39,061,OH,Hamilton County,26,43,2024
+17,097,47,165,TN,Sumner County,26,60,5777
+17,097,48,491,TX,Williamson County,26,61,2452
+17,097,51,059,VA,Fairfax County,26,68,3663
+17,097,11,001,DC,District of Columbia,25,27,1236
+17,097,12,127,FL,Volusia County,25,50,1476
+17,097,13,089,GA,DeKalb County,25,47,5441
+17,097,21,111,KY,Jefferson County,25,43,1955
+17,097,24,031,MD,Montgomery County,25,47,3491
+17,097,55,089,WI,Ozaukee County,25,53,4173
+17,097,12,105,FL,Polk County,24,48,1789
+17,097,12,109,FL,St. Johns County,24,60,5893
+17,097,15,003,HI,Honolulu County,24,52,1636
+17,097,17,143,IL,Peoria County,24,54,2877
+17,097,20,091,KS,Johnson County,24,49,2428
+17,097,06,067,CA,Sacramento County,23,41,1926
+17,097,17,085,IL,Jo Daviess County,23,38,2199
+17,097,17,093,IL,Kendall County,23,59,1192
+17,097,25,025,MA,Suffolk County,23,25,1499
+17,097,42,003,PA,Allegheny County,23,62,4543
+17,097,53,061,WA,Snohomish County,23,61,3660
+17,097,08,069,CO,Larimer County,22,37,2776
+17,097,13,067,GA,Cobb County,22,60,2001
+17,097,25,021,MA,Norfolk County,22,42,7824
+17,097,31,055,NE,Douglas County,22,36,1722
+17,097,37,133,NC,Onslow County,22,43,1100
+17,097,45,019,SC,Charleston County,22,46,13075
+17,097,51,013,VA,Arlington County,22,35,2379
+17,097,53,053,WA,Pierce County,22,47,1995
+17,097,12,019,FL,Clay County,21,44,2401
+17,097,12,033,FL,Escambia County,21,42,1785
+17,097,12,069,FL,Lake County,21,34,2207
+17,097,12,097,FL,Osceola County,21,28,988
+17,097,17,007,IL,Boone County,21,53,1382
+17,097,19,103,IA,Johnson County,21,34,1316
+17,097,48,339,TX,Montgomery County,21,44,3902
+17,097,06,111,CA,Ventura County,20,44,1268
+17,097,48,027,TX,Bell County,20,45,1256
+17,097,58,000,SS,Other flows - Same State,201,340,11628
+17,097,59,000,DS,Other flows - Different State,3500,7037,445657
+17,097,59,001,DS,Other flows - Northeast,434,847,69962
+17,097,59,003,DS,Other flows - Midwest,1044,2024,110006
+17,097,59,005,DS,Other flows - South,1489,3107,174897
+17,097,59,007,DS,Other flows - West,533,1059,90793
+17,097,57,009,FR,Foreign - Other flows,22,38,1199
+17,099,96,000,IL,LaSalle County Total Migration-US and Foreign,2463,4478,127705
+17,099,97,000,IL,LaSalle County Total Migration-US,2463,4478,127705
+17,099,97,001,IL,LaSalle County Total Migration-Same State,1608,2921,75823
+17,099,97,003,IL,LaSalle County Total Migration-Different State,855,1557,51882
+17,099,17,099,IL,LaSalle County Non-migrants,43109,88550,2899000
+17,099,17,011,IL,Bureau County,258,473,10556
+17,099,17,037,IL,DeKalb County,138,254,6395
+17,099,17,031,IL,Cook County,127,214,6344
+17,099,17,093,IL,Kendall County,124,242,7365
+17,099,17,105,IL,Livingston County,112,232,4505
+17,099,17,063,IL,Grundy County,100,176,5636
+17,099,17,197,IL,Will County,92,173,5229
+17,099,17,089,IL,Kane County,84,155,4218
+17,099,17,043,IL,DuPage County,76,118,3299
+17,099,17,113,IL,McLean County,55,78,1973
+17,099,17,123,IL,Marshall County,49,98,2465
+17,099,17,155,IL,Putnam County,49,93,2586
+17,099,17,103,IL,Lee County,46,88,2716
+17,099,17,143,IL,Peoria County,39,67,2199
+17,099,04,013,AZ,Maricopa County,31,51,1708
+17,099,17,179,IL,Tazewell County,22,44,848
+17,099,58,000,SS,Other flows - Same State,237,416,9490
+17,099,59,000,DS,Other flows - Different State,824,1506,50173
+17,099,59,001,DS,Other flows - Northeast,25,46,1658
+17,099,59,003,DS,Other flows - Midwest,284,498,16912
+17,099,59,005,DS,Other flows - South,374,750,22962
+17,099,59,007,DS,Other flows - West,141,212,8642
+17,099,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,101,96,000,IL,Lawrence County Total Migration-US and Foreign,270,518,10518
+17,101,97,000,IL,Lawrence County Total Migration-US,270,518,10518
+17,101,97,001,IL,Lawrence County Total Migration-Same State,97,168,3462
+17,101,97,003,IL,Lawrence County Total Migration-Different State,173,350,7055
+17,101,17,101,IL,Lawrence County Non-migrants,4906,10491,284296
+17,101,18,083,IN,Knox County,63,122,2596
+17,101,17,159,IL,Richland County,26,48,1236
+17,101,17,033,IL,Crawford County,23,37,728
+17,101,58,000,SS,Other flows - Same State,48,83,1498
+17,101,59,000,DS,Other flows - Different State,110,228,4459
+17,101,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,101,59,003,DS,Other flows - Midwest,72,146,2558
+17,101,59,005,DS,Other flows - South,38,82,1902
+17,101,59,007,DS,Other flows - West,-1,-1,-1
+17,101,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,103,96,000,IL,Lee County Total Migration-US and Foreign,867,1544,39816
+17,103,97,000,IL,Lee County Total Migration-US,867,1544,39816
+17,103,97,001,IL,Lee County Total Migration-Same State,616,1084,26795
+17,103,97,003,IL,Lee County Total Migration-Different State,251,460,13021
+17,103,17,103,IL,Lee County Non-migrants,12809,26306,881051
+17,103,17,195,IL,Whiteside County,180,333,6980
+17,103,17,141,IL,Ogle County,144,265,6959
+17,103,17,099,IL,LaSalle County,43,62,2191
+17,103,17,037,IL,DeKalb County,36,64,1465
+17,103,17,201,IL,Winnebago County,31,55,992
+17,103,17,031,IL,Cook County,29,45,1243
+17,103,17,089,IL,Kane County,20,30,1003
+17,103,58,000,SS,Other flows - Same State,133,230,5961
+17,103,59,000,DS,Other flows - Different State,251,460,13021
+17,103,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,103,59,003,DS,Other flows - Midwest,98,166,5242
+17,103,59,005,DS,Other flows - South,103,217,5530
+17,103,59,007,DS,Other flows - West,50,77,2249
+17,103,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,105,96,000,IL,Livingston County Total Migration-US and Foreign,785,1459,36365
+17,105,97,000,IL,Livingston County Total Migration-US,785,1459,36365
+17,105,97,001,IL,Livingston County Total Migration-Same State,554,1047,24112
+17,105,97,003,IL,Livingston County Total Migration-Different State,231,412,12252
+17,105,17,105,IL,Livingston County Non-migrants,13452,28910,938347
+17,105,17,113,IL,McLean County,149,304,6836
+17,105,17,099,IL,LaSalle County,92,184,3755
+17,105,17,063,IL,Grundy County,46,75,2381
+17,105,17,197,IL,Will County,34,65,1440
+17,105,17,091,IL,Kankakee County,29,57,1334
+17,105,17,031,IL,Cook County,25,45,898
+17,105,58,000,SS,Other flows - Same State,179,317,7469
+17,105,59,000,DS,Other flows - Different State,231,412,12252
+17,105,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,105,59,003,DS,Other flows - Midwest,66,132,3832
+17,105,59,005,DS,Other flows - South,122,213,6167
+17,105,59,007,DS,Other flows - West,43,67,2253
+17,107,96,000,IL,Logan County Total Migration-US and Foreign,585,1084,28552
+17,107,97,000,IL,Logan County Total Migration-US,585,1084,28552
+17,107,97,001,IL,Logan County Total Migration-Same State,432,775,18728
+17,107,97,003,IL,Logan County Total Migration-Different State,153,309,9824
+17,107,17,107,IL,Logan County Non-migrants,9855,20433,638714
+17,107,17,167,IL,Sangamon County,88,145,4473
+17,107,17,113,IL,McLean County,86,153,3908
+17,107,17,179,IL,Tazewell County,45,86,1942
+17,107,17,115,IL,Macon County,43,89,1944
+17,107,17,125,IL,Mason County,35,61,1085
+17,107,17,039,IL,De Witt County,26,53,1018
+17,107,17,143,IL,Peoria County,20,35,1323
+17,107,58,000,SS,Other flows - Same State,89,153,3034
+17,107,59,000,DS,Other flows - Different State,153,309,9824
+17,107,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,107,59,003,DS,Other flows - Midwest,54,120,2707
+17,107,59,005,DS,Other flows - South,77,153,6188
+17,107,59,007,DS,Other flows - West,22,36,929
+17,107,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,109,96,000,IL,McDonough County Total Migration-US and Foreign,801,1304,41716
+17,109,97,000,IL,McDonough County Total Migration-US,801,1304,41716
+17,109,97,001,IL,McDonough County Total Migration-Same State,415,659,13662
+17,109,97,003,IL,McDonough County Total Migration-Different State,386,645,28054
+17,109,17,109,IL,McDonough County Non-migrants,9012,18417,571234
+17,109,17,031,IL,Cook County,66,93,1650
+17,109,17,057,IL,Fulton County,50,82,1558
+17,109,17,067,IL,Hancock County,28,49,972
+17,109,17,143,IL,Peoria County,24,34,617
+17,109,17,001,IL,Adams County,20,33,813
+17,109,17,169,IL,Schuyler County,20,42,964
+17,109,58,000,SS,Other flows - Same State,207,326,7087
+17,109,59,000,DS,Other flows - Different State,386,645,28054
+17,109,59,001,DS,Other flows - Northeast,26,33,768
+17,109,59,003,DS,Other flows - Midwest,156,284,8282
+17,109,59,005,DS,Other flows - South,158,253,17241
+17,109,59,007,DS,Other flows - West,46,75,1764
+17,109,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,111,96,000,IL,McHenry County Total Migration-US and Foreign,8493,15111,660825
+17,111,97,000,IL,McHenry County Total Migration-US,8493,15111,660825
+17,111,97,001,IL,McHenry County Total Migration-Same State,4701,7994,315336
+17,111,97,003,IL,McHenry County Total Migration-Different State,3792,7117,345489
+17,111,17,111,IL,McHenry County Non-migrants,119238,266151,11053145
+17,111,17,031,IL,Cook County,1428,2208,103155
+17,111,17,089,IL,Kane County,1144,2057,81067
+17,111,17,097,IL,Lake County,1056,1847,68769
+17,111,17,043,IL,DuPage County,271,439,17853
+17,111,55,127,WI,Walworth County,256,473,17074
+17,111,04,013,AZ,Maricopa County,197,354,34644
+17,111,17,007,IL,Boone County,191,379,9690
+17,111,17,201,IL,Winnebago County,184,343,8350
+17,111,55,059,WI,Kenosha County,127,225,7023
+17,111,17,037,IL,DeKalb County,90,147,4364
+17,111,12,071,FL,Lee County,81,155,10225
+17,111,17,197,IL,Will County,75,122,4988
+17,111,55,079,WI,Milwaukee County,68,94,2743
+17,111,32,003,NV,Clark County,49,81,6392
+17,111,55,025,WI,Dane County,45,68,2576
+17,111,55,101,WI,Racine County,43,73,3130
+17,111,12,115,FL,Sarasota County,41,89,4652
+17,111,55,133,WI,Waukesha County,40,70,3983
+17,111,55,105,WI,Rock County,39,86,2328
+17,111,47,093,TN,Knox County,37,66,4425
+17,111,06,073,CA,San Diego County,36,63,2394
+17,111,08,041,CO,El Paso County,34,62,2216
+17,111,04,021,AZ,Pinal County,33,73,2661
+17,111,12,103,FL,Pinellas County,33,59,2708
+17,111,12,057,FL,Hillsborough County,28,51,2251
+17,111,12,101,FL,Pasco County,28,49,1878
+17,111,27,053,MN,Hennepin County,28,33,1587
+17,111,12,021,FL,Collier County,27,46,3865
+17,111,17,093,IL,Kendall County,27,43,1449
+17,111,48,201,TX,Harris County,27,54,2446
+17,111,08,031,CO,Denver County,26,47,1338
+17,111,06,037,CA,Los Angeles County,25,31,1225
+17,111,12,011,FL,Broward County,24,40,2012
+17,111,17,141,IL,Ogle County,24,47,1851
+17,111,48,439,TX,Tarrant County,21,39,1333
+17,111,58,000,SS,Other flows - Same State,211,362,13801
+17,111,59,000,DS,Other flows - Different State,2399,4638,219831
+17,111,59,001,DS,Other flows - Northeast,120,189,12532
+17,111,59,003,DS,Other flows - Midwest,730,1315,61483
+17,111,59,005,DS,Other flows - South,1131,2364,106419
+17,111,59,007,DS,Other flows - West,418,770,39397
+17,111,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,113,96,000,IL,McLean County Total Migration-US and Foreign,4152,7389,286446
+17,113,97,000,IL,McLean County Total Migration-US,4152,7389,286446
+17,113,97,001,IL,McLean County Total Migration-Same State,1959,3233,101403
+17,113,97,003,IL,McLean County Total Migration-Different State,2193,4156,185043
+17,113,17,113,IL,McLean County Non-migrants,60141,130191,5418019
+17,113,17,031,IL,Cook County,324,479,13729
+17,113,17,179,IL,Tazewell County,193,312,14218
+17,113,17,019,IL,Champaign County,151,236,6624
+17,113,17,143,IL,Peoria County,139,212,6556
+17,113,04,013,AZ,Maricopa County,124,243,12208
+17,113,17,105,IL,Livingston County,124,227,5129
+17,113,17,203,IL,Woodford County,121,229,7344
+17,113,48,085,TX,Collin County,87,237,14027
+17,113,17,167,IL,Sangamon County,85,145,4962
+17,113,17,107,IL,Logan County,83,146,3858
+17,113,17,039,IL,De Witt County,82,151,4349
+17,113,17,043,IL,DuPage County,66,99,3586
+17,113,17,115,IL,Macon County,53,113,2789
+17,113,17,197,IL,Will County,45,76,2418
+17,113,17,099,IL,LaSalle County,39,55,1544
+17,113,48,113,TX,Dallas County,34,61,4908
+17,113,18,097,IN,Marion County,29,47,1331
+17,113,29,189,MO,St. Louis County,29,48,2778
+17,113,17,119,IL,Madison County,28,45,1626
+17,113,12,071,FL,Lee County,27,54,5416
+17,113,17,053,IL,Ford County,27,47,864
+17,113,17,089,IL,Kane County,26,38,1056
+17,113,06,037,CA,Los Angeles County,25,37,1333
+17,113,17,097,IL,Lake County,23,36,2723
+17,113,29,510,MO,St. Louis city,23,26,1026
+17,113,32,003,NV,Clark County,23,40,1065
+17,113,48,439,TX,Tarrant County,23,47,1208
+17,113,55,025,WI,Dane County,23,30,1439
+17,113,47,037,TN,Davidson County,21,27,824
+17,113,58,000,SS,Other flows - Same State,350,587,18029
+17,113,59,000,DS,Other flows - Different State,1725,3262,136332
+17,113,59,001,DS,Other flows - Northeast,94,157,7934
+17,113,59,003,DS,Other flows - Midwest,545,1008,39505
+17,113,59,005,DS,Other flows - South,825,1676,74622
+17,113,59,007,DS,Other flows - West,261,421,14271
+17,113,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,115,96,000,IL,Macon County Total Migration-US and Foreign,2043,3896,134124
+17,115,97,000,IL,Macon County Total Migration-US,2043,3896,134124
+17,115,97,001,IL,Macon County Total Migration-Same State,1073,1964,60178
+17,115,97,003,IL,Macon County Total Migration-Different State,970,1932,73946
+17,115,17,115,IL,Macon County Non-migrants,38168,79342,2647157
+17,115,17,167,IL,Sangamon County,141,261,6956
+17,115,17,031,IL,Cook County,96,196,7730
+17,115,17,019,IL,Champaign County,93,153,4075
+17,115,17,113,IL,McLean County,79,149,5283
+17,115,17,147,IL,Piatt County,70,135,4163
+17,115,17,139,IL,Moultrie County,64,130,3207
+17,115,17,021,IL,Christian County,54,110,2931
+17,115,17,039,IL,De Witt County,50,98,2444
+17,115,17,173,IL,Shelby County,43,83,2297
+17,115,17,107,IL,Logan County,38,76,1845
+17,115,17,119,IL,Madison County,30,46,1631
+17,115,29,189,MO,St. Louis County,29,47,1836
+17,115,04,013,AZ,Maricopa County,26,50,2761
+17,115,17,029,IL,Coles County,22,37,624
+17,115,12,071,FL,Lee County,20,39,1855
+17,115,58,000,SS,Other flows - Same State,293,490,16992
+17,115,59,000,DS,Other flows - Different State,895,1796,67493
+17,115,59,001,DS,Other flows - Northeast,28,53,2204
+17,115,59,003,DS,Other flows - Midwest,293,582,21495
+17,115,59,005,DS,Other flows - South,442,892,32910
+17,115,59,007,DS,Other flows - West,132,269,10885
+17,115,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,117,96,000,IL,Macoupin County Total Migration-US and Foreign,1073,1971,49017
+17,117,97,000,IL,Macoupin County Total Migration-US,1073,1971,49017
+17,117,97,001,IL,Macoupin County Total Migration-Same State,768,1402,34166
+17,117,97,003,IL,Macoupin County Total Migration-Different State,305,569,14851
+17,117,17,117,IL,Macoupin County Non-migrants,16717,35292,1065099
+17,117,17,119,IL,Madison County,254,484,12200
+17,117,17,167,IL,Sangamon County,145,241,6356
+17,117,17,135,IL,Montgomery County,124,242,4703
+17,117,17,083,IL,Jersey County,68,123,3267
+17,117,17,163,IL,St. Clair County,32,53,994
+17,117,29,189,MO,St. Louis County,22,30,1066
+17,117,58,000,SS,Other flows - Same State,145,259,6646
+17,117,59,000,DS,Other flows - Different State,283,539,13785
+17,117,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,117,59,003,DS,Other flows - Midwest,115,209,5696
+17,117,59,005,DS,Other flows - South,116,229,5735
+17,117,59,007,DS,Other flows - West,52,101,2354
+17,119,96,000,IL,Madison County Total Migration-US and Foreign,5643,10341,316071
+17,119,97,000,IL,Madison County Total Migration-US,5623,10295,314775
+17,119,97,001,IL,Madison County Total Migration-Same State,2503,4658,118751
+17,119,97,003,IL,Madison County Total Migration-Different State,3120,5637,196024
+17,119,98,000,IL,Madison County Total Migration-Foreign,20,46,1296
+17,119,17,119,IL,Madison County Non-migrants,99087,207615,7586778
+17,119,17,163,IL,St. Clair County,1059,2019,44965
+17,119,29,189,MO,St. Louis County,557,925,28590
+17,119,29,510,MO,St. Louis city,341,465,16017
+17,119,17,117,IL,Macoupin County,311,609,16592
+17,119,17,083,IL,Jersey County,214,403,11583
+17,119,29,183,MO,St. Charles County,206,376,13472
+17,119,17,005,IL,Bond County,115,252,6508
+17,119,17,027,IL,Clinton County,107,211,6755
+17,119,29,099,MO,Jefferson County,105,191,5700
+17,119,17,167,IL,Sangamon County,85,131,3707
+17,119,17,031,IL,Cook County,75,104,2742
+17,119,17,133,IL,Monroe County,50,79,3824
+17,119,04,013,AZ,Maricopa County,47,87,2699
+17,119,29,071,MO,Franklin County,38,79,1844
+17,119,17,135,IL,Montgomery County,37,61,1424
+17,119,12,071,FL,Lee County,29,49,2791
+17,119,48,201,TX,Harris County,25,37,1468
+17,119,17,061,IL,Greene County,24,61,962
+17,119,29,029,MO,Camden County,24,46,2613
+17,119,17,121,IL,Marion County,23,38,695
+17,119,17,115,IL,Macon County,22,28,915
+17,119,17,019,IL,Champaign County,21,38,935
+17,119,32,003,NV,Clark County,21,45,1042
+17,119,29,077,MO,Greene County,20,36,520
+17,119,29,113,MO,Lincoln County,20,40,1655
+17,119,58,000,SS,Other flows - Same State,360,624,17145
+17,119,59,000,DS,Other flows - Different State,1687,3261,117615
+17,119,59,001,DS,Other flows - Northeast,74,128,4517
+17,119,59,003,DS,Other flows - Midwest,476,901,28424
+17,119,59,005,DS,Other flows - South,858,1687,68465
+17,119,59,007,DS,Other flows - West,279,545,16208
+17,119,57,009,FR,Foreign - Other flows,20,46,1296
+17,121,96,000,IL,Marion County Total Migration-US and Foreign,864,1672,33487
+17,121,97,000,IL,Marion County Total Migration-US,864,1672,33487
+17,121,97,001,IL,Marion County Total Migration-Same State,568,1130,20094
+17,121,97,003,IL,Marion County Total Migration-Different State,296,542,13394
+17,121,17,121,IL,Marion County Non-migrants,13900,29403,796239
+17,121,17,027,IL,Clinton County,138,305,5279
+17,121,17,081,IL,Jefferson County,102,215,3239
+17,121,17,051,IL,Fayette County,45,91,1648
+17,121,17,189,IL,Washington County,42,95,1610
+17,121,17,163,IL,St. Clair County,41,75,2063
+17,121,17,119,IL,Madison County,21,32,529
+17,121,29,189,MO,St. Louis County,21,27,1779
+17,121,58,000,SS,Other flows - Same State,179,317,5725
+17,121,59,000,DS,Other flows - Different State,275,515,11615
+17,121,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,121,59,003,DS,Other flows - Midwest,94,169,3394
+17,121,59,005,DS,Other flows - South,136,262,6484
+17,121,59,007,DS,Other flows - West,45,84,1736
+17,121,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,123,96,000,IL,Marshall County Total Migration-US and Foreign,362,679,18343
+17,123,97,000,IL,Marshall County Total Migration-US,362,679,18343
+17,123,97,001,IL,Marshall County Total Migration-Same State,302,558,13758
+17,123,97,003,IL,Marshall County Total Migration-Different State,60,121,4585
+17,123,17,123,IL,Marshall County Non-migrants,4562,9425,293828
+17,123,17,143,IL,Peoria County,81,155,4191
+17,123,17,203,IL,Woodford County,48,104,2365
+17,123,17,099,IL,LaSalle County,44,70,1200
+17,123,17,179,IL,Tazewell County,37,57,1403
+17,123,17,011,IL,Bureau County,20,35,528
+17,123,58,000,SS,Other flows - Same State,72,137,4071
+17,123,59,000,DS,Other flows - Different State,60,121,4585
+17,123,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,123,59,003,DS,Other flows - Midwest,25,43,1701
+17,123,59,005,DS,Other flows - South,35,78,2884
+17,123,59,007,DS,Other flows - West,-1,-1,-1
+17,125,96,000,IL,Mason County Total Migration-US and Foreign,348,651,14802
+17,125,97,000,IL,Mason County Total Migration-US,348,651,14802
+17,125,97,001,IL,Mason County Total Migration-Same State,297,547,12232
+17,125,97,003,IL,Mason County Total Migration-Different State,51,104,2570
+17,125,17,125,IL,Mason County Non-migrants,4929,10301,298389
+17,125,17,179,IL,Tazewell County,91,186,3203
+17,125,17,107,IL,Logan County,36,69,1437
+17,125,17,057,IL,Fulton County,24,43,877
+17,125,17,167,IL,Sangamon County,24,42,1375
+17,125,17,143,IL,Peoria County,22,35,870
+17,125,58,000,SS,Other flows - Same State,100,172,4470
+17,125,59,000,DS,Other flows - Different State,51,104,2570
+17,125,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,125,59,003,DS,Other flows - Midwest,20,46,866
+17,125,59,005,DS,Other flows - South,31,58,1704
+17,125,59,007,DS,Other flows - West,-1,-1,-1
+17,127,96,000,IL,Massac County Total Migration-US and Foreign,321,656,12763
+17,127,97,000,IL,Massac County Total Migration-US,321,656,12763
+17,127,97,001,IL,Massac County Total Migration-Same State,98,203,3445
+17,127,97,003,IL,Massac County Total Migration-Different State,223,453,9318
+17,127,17,127,IL,Massac County Non-migrants,4789,10438,274410
+17,127,21,145,KY,McCracken County,90,184,3412
+17,127,17,087,IL,Johnson County,20,43,664
+17,127,58,000,SS,Other flows - Same State,78,160,2781
+17,127,59,000,DS,Other flows - Different State,133,269,5906
+17,127,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,127,59,003,DS,Other flows - Midwest,26,56,833
+17,127,59,005,DS,Other flows - South,107,213,5072
+17,127,59,007,DS,Other flows - West,-1,-1,-1
+17,129,96,000,IL,Menard County Total Migration-US and Foreign,365,682,18475
+17,129,97,000,IL,Menard County Total Migration-US,365,682,18475
+17,129,97,001,IL,Menard County Total Migration-Same State,293,549,14512
+17,129,97,003,IL,Menard County Total Migration-Different State,72,133,3962
+17,129,17,129,IL,Menard County Non-migrants,4764,10316,376965
+17,129,17,167,IL,Sangamon County,169,330,8764
+17,129,58,000,SS,Other flows - Same State,124,219,5749
+17,129,59,000,DS,Other flows - Different State,72,133,3962
+17,129,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,129,59,003,DS,Other flows - Midwest,36,77,1951
+17,129,59,005,DS,Other flows - South,36,56,2011
+17,129,59,007,DS,Other flows - West,-1,-1,-1
+17,131,96,000,IL,Mercer County Total Migration-US and Foreign,401,714,19087
+17,131,97,000,IL,Mercer County Total Migration-US,401,714,19087
+17,131,97,001,IL,Mercer County Total Migration-Same State,232,419,10877
+17,131,97,003,IL,Mercer County Total Migration-Different State,169,295,8210
+17,131,17,131,IL,Mercer County Non-migrants,6122,13313,413628
+17,131,17,161,IL,Rock Island County,122,206,5702
+17,131,19,163,IA,Scott County,32,44,1557
+17,131,17,073,IL,Henry County,27,58,1607
+17,131,17,187,IL,Warren County,26,61,1084
+17,131,17,095,IL,Knox County,22,41,1161
+17,131,19,139,IA,Muscatine County,21,40,752
+17,131,58,000,SS,Other flows - Same State,35,53,1323
+17,131,59,000,DS,Other flows - Different State,116,211,5901
+17,131,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,131,59,003,DS,Other flows - Midwest,44,86,2146
+17,131,59,005,DS,Other flows - South,46,84,2632
+17,131,59,007,DS,Other flows - West,26,41,1123
+17,133,96,000,IL,Monroe County Total Migration-US and Foreign,735,1220,74195
+17,133,97,000,IL,Monroe County Total Migration-US,735,1220,74195
+17,133,97,001,IL,Monroe County Total Migration-Same State,319,549,19655
+17,133,97,003,IL,Monroe County Total Migration-Different State,416,671,54540
+17,133,17,133,IL,Monroe County Non-migrants,13709,31036,1315920
+17,133,17,163,IL,St. Clair County,173,297,10821
+17,133,29,189,MO,St. Louis County,134,218,9830
+17,133,17,157,IL,Randolph County,57,96,2974
+17,133,29,510,MO,St. Louis city,54,64,2978
+17,133,29,099,MO,Jefferson County,44,75,2578
+17,133,17,119,IL,Madison County,43,74,3027
+17,133,29,183,MO,St. Charles County,20,35,1717
+17,133,58,000,SS,Other flows - Same State,46,82,2834
+17,133,59,000,DS,Other flows - Different State,164,279,37437
+17,133,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,133,59,003,DS,Other flows - Midwest,63,127,28096
+17,133,59,005,DS,Other flows - South,78,121,7561
+17,133,59,007,DS,Other flows - West,23,31,1779
+17,133,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,135,96,000,IL,Montgomery County Total Migration-US and Foreign,576,1087,27725
+17,135,97,000,IL,Montgomery County Total Migration-US,576,1087,27725
+17,135,97,001,IL,Montgomery County Total Migration-Same State,394,739,17351
+17,135,97,003,IL,Montgomery County Total Migration-Different State,182,348,10374
+17,135,17,135,IL,Montgomery County Non-migrants,9957,21037,648639
+17,135,17,117,IL,Macoupin County,98,185,3793
+17,135,17,167,IL,Sangamon County,56,97,2648
+17,135,17,119,IL,Madison County,45,73,2269
+17,135,17,021,IL,Christian County,42,81,2413
+17,135,17,051,IL,Fayette County,26,55,861
+17,135,58,000,SS,Other flows - Same State,127,248,5366
+17,135,59,000,DS,Other flows - Different State,182,348,10374
+17,135,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,135,59,003,DS,Other flows - Midwest,79,155,3695
+17,135,59,005,DS,Other flows - South,75,141,5071
+17,135,59,007,DS,Other flows - West,28,52,1609
+17,135,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,137,96,000,IL,Morgan County Total Migration-US and Foreign,719,1319,36687
+17,137,97,000,IL,Morgan County Total Migration-US,719,1319,36687
+17,137,97,001,IL,Morgan County Total Migration-Same State,463,868,19725
+17,137,97,003,IL,Morgan County Total Migration-Different State,256,451,16962
+17,137,17,137,IL,Morgan County Non-migrants,12131,24703,778713
+17,137,17,167,IL,Sangamon County,149,271,7977
+17,137,17,171,IL,Scott County,51,96,1710
+17,137,17,017,IL,Cass County,43,86,1560
+17,137,17,061,IL,Greene County,23,37,629
+17,137,58,000,SS,Other flows - Same State,197,378,7848
+17,137,59,000,DS,Other flows - Different State,256,451,16962
+17,137,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,137,59,003,DS,Other flows - Midwest,110,194,5856
+17,137,59,005,DS,Other flows - South,114,213,9148
+17,137,59,007,DS,Other flows - West,32,44,1958
+17,137,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,139,96,000,IL,Moultrie County Total Migration-US and Foreign,336,702,18125
+17,139,97,000,IL,Moultrie County Total Migration-US,336,702,18125
+17,139,97,001,IL,Moultrie County Total Migration-Same State,267,549,13364
+17,139,97,003,IL,Moultrie County Total Migration-Different State,69,153,4761
+17,139,17,139,IL,Moultrie County Non-migrants,5191,12110,393490
+17,139,17,029,IL,Coles County,57,117,2322
+17,139,17,115,IL,Macon County,57,117,2541
+17,139,17,041,IL,Douglas County,48,113,2684
+17,139,58,000,SS,Other flows - Same State,105,202,5818
+17,139,59,000,DS,Other flows - Different State,69,153,4761
+17,139,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,139,59,003,DS,Other flows - Midwest,31,91,2041
+17,139,59,005,DS,Other flows - South,38,62,2720
+17,139,59,007,DS,Other flows - West,-1,-1,-1
+17,141,96,000,IL,Ogle County Total Migration-US and Foreign,1368,2494,79948
+17,141,97,000,IL,Ogle County Total Migration-US,1368,2494,79948
+17,141,97,001,IL,Ogle County Total Migration-Same State,908,1622,47462
+17,141,97,003,IL,Ogle County Total Migration-Different State,460,872,32486
+17,141,17,141,IL,Ogle County Non-migrants,19886,42887,1395065
+17,141,17,201,IL,Winnebago County,266,470,14433
+17,141,17,103,IL,Lee County,154,274,7163
+17,141,17,037,IL,DeKalb County,109,192,5394
+17,141,17,195,IL,Whiteside County,56,122,1923
+17,141,17,177,IL,Stephenson County,54,100,2833
+17,141,17,031,IL,Cook County,41,60,2034
+17,141,17,089,IL,Kane County,35,63,2548
+17,141,17,007,IL,Boone County,28,62,1891
+17,141,04,013,AZ,Maricopa County,25,40,2020
+17,141,58,000,SS,Other flows - Same State,165,279,9244
+17,141,59,000,DS,Other flows - Different State,435,832,30466
+17,141,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,141,59,003,DS,Other flows - Midwest,166,312,9996
+17,141,59,005,DS,Other flows - South,190,364,14855
+17,141,59,007,DS,Other flows - West,79,156,5616
+17,141,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,143,96,000,IL,Peoria County Total Migration-US and Foreign,5064,9303,340162
+17,143,97,000,IL,Peoria County Total Migration-US,5064,9303,340162
+17,143,97,001,IL,Peoria County Total Migration-Same State,2706,4821,138469
+17,143,97,003,IL,Peoria County Total Migration-Different State,2358,4482,201693
+17,143,17,143,IL,Peoria County Non-migrants,67662,142601,5438284
+17,143,17,179,IL,Tazewell County,1105,1996,53825
+17,143,17,031,IL,Cook County,245,401,17435
+17,143,17,203,IL,Woodford County,190,363,9921
+17,143,17,113,IL,McLean County,140,218,5903
+17,143,17,057,IL,Fulton County,123,239,5699
+17,143,17,167,IL,Sangamon County,86,161,3778
+17,143,04,013,AZ,Maricopa County,84,159,5346
+17,143,17,095,IL,Knox County,77,149,5387
+17,143,17,123,IL,Marshall County,68,102,3827
+17,143,17,019,IL,Champaign County,62,98,2933
+17,143,17,043,IL,DuPage County,48,96,3921
+17,143,48,201,TX,Harris County,46,93,3904
+17,143,17,197,IL,Will County,41,81,2637
+17,143,29,189,MO,St. Louis County,39,69,3046
+17,143,18,097,IN,Marion County,38,75,2162
+17,143,17,115,IL,Macon County,34,57,1544
+17,143,48,113,TX,Dallas County,34,62,1566
+17,143,12,071,FL,Lee County,33,70,5441
+17,143,17,175,IL,Stark County,29,46,1154
+17,143,06,037,CA,Los Angeles County,28,45,3353
+17,143,17,161,IL,Rock Island County,28,64,1183
+17,143,19,163,IA,Scott County,28,46,1261
+17,143,17,119,IL,Madison County,27,35,1307
+17,143,06,073,CA,San Diego County,26,40,3790
+17,143,17,097,IL,Lake County,26,44,2481
+17,143,12,057,FL,Hillsborough County,25,45,1020
+17,143,17,073,IL,Henry County,25,40,1112
+17,143,32,003,NV,Clark County,25,53,2038
+17,143,48,085,TX,Collin County,25,54,2395
+17,143,04,019,AZ,Pima County,23,45,2847
+17,143,17,089,IL,Kane County,23,38,1755
+17,143,47,037,TN,Davidson County,23,35,2306
+17,143,47,157,TN,Shelby County,23,47,1594
+17,143,48,439,TX,Tarrant County,23,62,2741
+17,143,55,079,WI,Milwaukee County,23,51,1163
+17,143,17,099,IL,LaSalle County,22,35,825
+17,143,26,125,MI,Oakland County,20,33,1937
+17,143,58,000,SS,Other flows - Same State,307,558,11841
+17,143,59,000,DS,Other flows - Different State,1792,3398,153781
+17,143,59,001,DS,Other flows - Northeast,108,203,11498
+17,143,59,003,DS,Other flows - Midwest,556,1035,39709
+17,143,59,005,DS,Other flows - South,846,1641,80535
+17,143,59,007,DS,Other flows - West,282,519,22039
+17,143,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,145,96,000,IL,Perry County Total Migration-US and Foreign,414,761,18282
+17,145,97,000,IL,Perry County Total Migration-US,414,761,18282
+17,145,97,001,IL,Perry County Total Migration-Same State,314,595,13710
+17,145,97,003,IL,Perry County Total Migration-Different State,100,166,4572
+17,145,17,145,IL,Perry County Non-migrants,6867,14604,409152
+17,145,17,077,IL,Jackson County,74,137,2993
+17,145,17,157,IL,Randolph County,54,113,1993
+17,145,17,055,IL,Franklin County,40,66,1416
+17,145,17,199,IL,Williamson County,32,56,1747
+17,145,17,189,IL,Washington County,20,39,812
+17,145,58,000,SS,Other flows - Same State,94,184,4749
+17,145,59,000,DS,Other flows - Different State,100,166,4572
+17,145,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,145,59,003,DS,Other flows - Midwest,48,72,2020
+17,145,59,005,DS,Other flows - South,52,94,2552
+17,145,59,007,DS,Other flows - West,-1,-1,-1
+17,147,96,000,IL,Piatt County Total Migration-US and Foreign,459,876,37231
+17,147,97,000,IL,Piatt County Total Migration-US,459,876,37231
+17,147,97,001,IL,Piatt County Total Migration-Same State,323,602,24028
+17,147,97,003,IL,Piatt County Total Migration-Different State,136,274,13203
+17,147,17,147,IL,Piatt County Non-migrants,6325,13887,515044
+17,147,17,019,IL,Champaign County,102,169,7058
+17,147,17,115,IL,Macon County,53,113,2667
+17,147,17,041,IL,Douglas County,33,62,1733
+17,147,17,039,IL,De Witt County,24,56,1179
+17,147,17,139,IL,Moultrie County,21,37,911
+17,147,58,000,SS,Other flows - Same State,90,165,10479
+17,147,59,000,DS,Other flows - Different State,136,274,13203
+17,147,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,147,59,003,DS,Other flows - Midwest,43,80,3836
+17,147,59,005,DS,Other flows - South,69,151,6273
+17,147,59,007,DS,Other flows - West,24,43,3094
+17,149,96,000,IL,Pike County Total Migration-US and Foreign,284,554,11811
+17,149,97,000,IL,Pike County Total Migration-US,284,554,11811
+17,149,97,001,IL,Pike County Total Migration-Same State,170,287,7013
+17,149,97,003,IL,Pike County Total Migration-Different State,114,267,4798
+17,149,17,149,IL,Pike County Non-migrants,5436,11908,324883
+17,149,17,001,IL,Adams County,48,83,2549
+17,149,17,137,IL,Morgan County,30,48,998
+17,149,58,000,SS,Other flows - Same State,92,156,3467
+17,149,59,000,DS,Other flows - Different State,114,267,4798
+17,149,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,149,59,003,DS,Other flows - Midwest,84,185,3367
+17,149,59,005,DS,Other flows - South,30,82,1431
+17,149,59,007,DS,Other flows - West,-1,-1,-1
+17,151,96,000,IL,Pope County Total Migration-US and Foreign,85,183,3101
+17,151,97,000,IL,Pope County Total Migration-US,85,183,3101
+17,151,97,001,IL,Pope County Total Migration-Same State,60,128,2063
+17,151,97,003,IL,Pope County Total Migration-Different State,25,55,1039
+17,151,17,151,IL,Pope County Non-migrants,1260,2592,68200
+17,151,17,127,IL,Massac County,20,44,480
+17,151,58,000,SS,Other flows - Same State,40,84,1583
+17,151,59,000,DS,Other flows - Different State,25,55,1039
+17,151,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,151,59,005,DS,Other flows - South,25,55,1039
+17,151,59,007,DS,Other flows - West,-1,-1,-1
+17,153,96,000,IL,Pulaski County Total Migration-US and Foreign,126,243,5063
+17,153,97,000,IL,Pulaski County Total Migration-US,126,243,5063
+17,153,97,001,IL,Pulaski County Total Migration-Same State,74,149,3112
+17,153,97,003,IL,Pulaski County Total Migration-Different State,52,94,1951
+17,153,17,153,IL,Pulaski County Non-migrants,1810,3880,88232
+17,153,58,000,SS,Other flows - Same State,74,149,3112
+17,153,59,000,DS,Other flows - Different State,52,94,1951
+17,153,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,153,59,003,DS,Other flows - Midwest,28,47,878
+17,153,59,005,DS,Other flows - South,24,47,1073
+17,153,59,007,DS,Other flows - West,-1,-1,-1
+17,155,96,000,IL,Putnam County Total Migration-US and Foreign,160,279,7033
+17,155,97,000,IL,Putnam County Total Migration-US,160,279,7033
+17,155,97,001,IL,Putnam County Total Migration-Same State,133,230,5286
+17,155,97,003,IL,Putnam County Total Migration-Different State,27,49,1747
+17,155,17,155,IL,Putnam County Non-migrants,2316,4778,175311
+17,155,17,099,IL,LaSalle County,48,87,2094
+17,155,17,011,IL,Bureau County,25,53,1024
+17,155,17,123,IL,Marshall County,22,42,689
+17,155,58,000,SS,Other flows - Same State,38,48,1479
+17,155,59,000,DS,Other flows - Different State,27,49,1747
+17,155,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,155,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,155,59,005,DS,Other flows - South,27,49,1747
+17,155,59,007,DS,Other flows - West,-1,-1,-1
+17,155,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,157,96,000,IL,Randolph County Total Migration-US and Foreign,580,1039,26114
+17,157,97,000,IL,Randolph County Total Migration-US,580,1039,26114
+17,157,97,001,IL,Randolph County Total Migration-Same State,379,684,17188
+17,157,97,003,IL,Randolph County Total Migration-Different State,201,355,8926
+17,157,17,157,IL,Randolph County Non-migrants,10607,22243,688840
+17,157,17,133,IL,Monroe County,90,187,5505
+17,157,17,163,IL,St. Clair County,87,162,3034
+17,157,17,145,IL,Perry County,56,92,2360
+17,157,17,077,IL,Jackson County,36,70,1740
+17,157,29,157,MO,Perry County,34,66,1292
+17,157,17,119,IL,Madison County,20,26,763
+17,157,58,000,SS,Other flows - Same State,90,147,3786
+17,157,59,000,DS,Other flows - Different State,167,289,7634
+17,157,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,157,59,003,DS,Other flows - Midwest,95,162,4477
+17,157,59,005,DS,Other flows - South,52,95,2238
+17,157,59,007,DS,Other flows - West,20,32,919
+17,159,96,000,IL,Richland County Total Migration-US and Foreign,307,570,12283
+17,159,97,000,IL,Richland County Total Migration-US,307,570,12283
+17,159,97,001,IL,Richland County Total Migration-Same State,186,340,6275
+17,159,97,003,IL,Richland County Total Migration-Different State,121,230,6009
+17,159,17,159,IL,Richland County Non-migrants,5798,12751,350041
+17,159,17,025,IL,Clay County,32,69,959
+17,159,17,079,IL,Jasper County,27,55,1074
+17,159,17,101,IL,Lawrence County,23,39,871
+17,159,58,000,SS,Other flows - Same State,104,177,3371
+17,159,59,000,DS,Other flows - Different State,121,230,6009
+17,159,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,159,59,003,DS,Other flows - Midwest,66,129,3412
+17,159,59,005,DS,Other flows - South,55,101,2597
+17,159,59,007,DS,Other flows - West,-1,-1,-1
+17,161,96,000,IL,Rock Island County Total Migration-US and Foreign,3458,6430,196470
+17,161,97,000,IL,Rock Island County Total Migration-US,3458,6430,196470
+17,161,97,001,IL,Rock Island County Total Migration-Same State,900,1650,46434
+17,161,97,003,IL,Rock Island County Total Migration-Different State,2558,4780,150036
+17,161,17,161,IL,Rock Island County Non-migrants,55113,112462,3565296
+17,161,19,163,IA,Scott County,1085,2022,62191
+17,161,17,073,IL,Henry County,319,599,14859
+17,161,17,131,IL,Mercer County,113,213,5851
+17,161,17,031,IL,Cook County,107,175,6772
+17,161,17,195,IL,Whiteside County,56,98,4094
+17,161,19,045,IA,Clinton County,48,80,1674
+17,161,19,103,IA,Johnson County,47,68,2147
+17,161,19,139,IA,Muscatine County,45,80,1840
+17,161,19,153,IA,Polk County,41,82,2046
+17,161,04,013,AZ,Maricopa County,37,67,4969
+17,161,19,113,IA,Linn County,32,69,1943
+17,161,17,095,IL,Knox County,31,51,1083
+17,161,17,043,IL,DuPage County,29,48,1650
+17,161,12,071,FL,Lee County,27,50,3047
+17,161,58,000,SS,Other flows - Same State,245,466,12125
+17,161,59,000,DS,Other flows - Different State,1196,2262,70180
+17,161,59,001,DS,Other flows - Northeast,44,89,2919
+17,161,59,003,DS,Other flows - Midwest,452,823,23795
+17,161,59,005,DS,Other flows - South,524,1033,33892
+17,161,59,007,DS,Other flows - West,176,317,9574
+17,161,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,163,96,000,IL,St. Clair County Total Migration-US and Foreign,6491,13333,420133
+17,163,97,000,IL,St. Clair County Total Migration-US,6352,12949,410779
+17,163,97,001,IL,St. Clair County Total Migration-Same State,2224,4324,113825
+17,163,97,003,IL,St. Clair County Total Migration-Different State,4128,8625,296953
+17,163,98,000,IL,St. Clair County Total Migration-Foreign,139,384,9355
+17,163,17,163,IL,St. Clair County Non-migrants,93201,197999,6661157
+17,163,17,119,IL,Madison County,1109,2167,51339
+17,163,29,189,MO,St. Louis County,632,1177,36810
+17,163,29,510,MO,St. Louis city,427,669,17059
+17,163,17,133,IL,Monroe County,287,542,21220
+17,163,17,027,IL,Clinton County,162,326,9380
+17,163,57,005,FR,Foreign - APO/FPO ZIPs,139,384,9355
+17,163,29,099,MO,Jefferson County,120,236,7533
+17,163,29,183,MO,St. Charles County,117,205,7342
+17,163,17,157,IL,Randolph County,104,211,4564
+17,163,17,031,IL,Cook County,69,108,3092
+17,163,48,029,TX,Bexar County,63,180,4442
+17,163,04,013,AZ,Maricopa County,57,120,4599
+17,163,17,167,IL,Sangamon County,46,88,2201
+17,163,17,189,IL,Washington County,41,84,1823
+17,163,29,071,MO,Franklin County,39,70,2985
+17,163,08,041,CO,El Paso County,37,95,2812
+17,163,51,059,VA,Fairfax County,34,106,3179
+17,163,32,003,NV,Clark County,31,87,2026
+17,163,48,201,TX,Harris County,31,69,1314
+17,163,48,113,TX,Dallas County,30,50,1321
+17,163,17,117,IL,Macoupin County,29,52,1165
+17,163,17,077,IL,Jackson County,27,53,1004
+17,163,17,199,IL,Williamson County,27,56,1904
+17,163,12,057,FL,Hillsborough County,26,72,2032
+17,163,15,003,HI,Honolulu County,26,101,2383
+17,163,12,091,FL,Okaloosa County,24,57,1675
+17,163,47,157,TN,Shelby County,24,47,895
+17,163,48,439,TX,Tarrant County,24,52,1043
+17,163,29,095,MO,Jackson County,23,47,1354
+17,163,06,073,CA,San Diego County,21,37,853
+17,163,06,095,CA,Solano County,20,63,1516
+17,163,12,071,FL,Lee County,20,31,3217
+17,163,29,187,MO,St. Francois County,20,34,706
+17,163,39,113,OH,Montgomery County,20,58,1466
+17,163,58,000,SS,Other flows - Same State,323,637,16133
+17,163,59,000,DS,Other flows - Different State,2262,4962,188392
+17,163,59,001,DS,Other flows - Northeast,112,234,7347
+17,163,59,003,DS,Other flows - Midwest,554,1139,31336
+17,163,59,005,DS,Other flows - South,1233,2766,126524
+17,163,59,007,DS,Other flows - West,363,823,23183
+17,163,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,165,96,000,IL,Saline County Total Migration-US and Foreign,482,937,19404
+17,165,97,000,IL,Saline County Total Migration-US,482,937,19404
+17,165,97,001,IL,Saline County Total Migration-Same State,311,612,12118
+17,165,97,003,IL,Saline County Total Migration-Different State,171,325,7286
+17,165,17,165,IL,Saline County Non-migrants,7968,17332,481422
+17,165,17,199,IL,Williamson County,89,183,4105
+17,165,17,055,IL,Franklin County,28,50,713
+17,165,17,193,IL,White County,28,56,1140
+17,165,17,059,IL,Gallatin County,26,54,945
+17,165,58,000,SS,Other flows - Same State,140,269,5215
+17,165,59,000,DS,Other flows - Different State,171,325,7286
+17,165,59,003,DS,Other flows - Midwest,70,138,2413
+17,165,59,005,DS,Other flows - South,101,187,4873
+17,165,59,007,DS,Other flows - West,-1,-1,-1
+17,165,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,167,96,000,IL,Sangamon County Total Migration-US and Foreign,4114,7237,255664
+17,167,97,000,IL,Sangamon County Total Migration-US,4114,7237,255664
+17,167,97,001,IL,Sangamon County Total Migration-Same State,2054,3615,99624
+17,167,97,003,IL,Sangamon County Total Migration-Different State,2060,3622,156040
+17,167,17,167,IL,Sangamon County Non-migrants,78971,159555,6451629
+17,167,17,031,IL,Cook County,242,369,12363
+17,167,17,129,IL,Menard County,182,344,8665
+17,167,17,021,IL,Christian County,143,263,6871
+17,167,17,115,IL,Macon County,143,262,6588
+17,167,17,117,IL,Macoupin County,141,256,5805
+17,167,17,137,IL,Morgan County,134,274,6405
+17,167,17,107,IL,Logan County,112,190,4860
+17,167,17,119,IL,Madison County,86,143,3551
+17,167,17,113,IL,McLean County,82,124,4208
+17,167,29,189,MO,St. Louis County,77,135,5535
+17,167,17,019,IL,Champaign County,72,114,3881
+17,167,04,013,AZ,Maricopa County,60,108,4555
+17,167,17,135,IL,Montgomery County,60,107,2612
+17,167,29,510,MO,St. Louis city,54,71,4390
+17,167,17,143,IL,Peoria County,53,109,2264
+17,167,17,017,IL,Cass County,49,94,2266
+17,167,17,163,IL,St. Clair County,41,67,2351
+17,167,17,043,IL,DuPage County,39,58,2233
+17,167,29,183,MO,St. Charles County,38,57,3369
+17,167,17,179,IL,Tazewell County,31,68,1379
+17,167,12,071,FL,Lee County,30,51,4088
+17,167,17,197,IL,Will County,30,51,1742
+17,167,18,097,IN,Marion County,28,49,1157
+17,167,48,113,TX,Dallas County,27,47,1012
+17,167,17,001,IL,Adams County,26,54,1191
+17,167,17,097,IL,Lake County,24,43,2377
+17,167,17,089,IL,Kane County,22,35,888
+17,167,32,003,NV,Clark County,22,46,1603
+17,167,47,037,TN,Davidson County,22,25,707
+17,167,12,015,FL,Charlotte County,20,35,2583
+17,167,17,061,IL,Greene County,20,29,531
+17,167,48,085,TX,Collin County,20,37,745
+17,167,58,000,SS,Other flows - Same State,322,561,16594
+17,167,59,000,DS,Other flows - Different State,1662,2961,126297
+17,167,59,001,DS,Other flows - Northeast,83,133,5796
+17,167,59,003,DS,Other flows - Midwest,481,882,33458
+17,167,59,005,DS,Other flows - South,814,1481,68161
+17,167,59,007,DS,Other flows - West,284,465,18882
+17,167,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,169,96,000,IL,Schuyler County Total Migration-US and Foreign,150,283,4991
+17,169,97,000,IL,Schuyler County Total Migration-US,150,283,4991
+17,169,97,001,IL,Schuyler County Total Migration-Same State,150,283,4991
+17,169,17,169,IL,Schuyler County Non-migrants,2520,5068,149819
+17,169,17,017,IL,Cass County,29,55,1200
+17,169,17,109,IL,McDonough County,24,40,828
+17,169,58,000,SS,Other flows - Same State,97,188,2963
+17,169,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,169,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,169,59,005,DS,Other flows - South,-1,-1,-1
+17,169,59,007,DS,Other flows - West,-1,-1,-1
+17,169,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,171,96,000,IL,Scott County Total Migration-US and Foreign,98,181,4423
+17,171,97,000,IL,Scott County Total Migration-US,98,181,4423
+17,171,97,001,IL,Scott County Total Migration-Same State,98,181,4423
+17,171,17,171,IL,Scott County Non-migrants,1945,4095,122276
+17,171,17,137,IL,Morgan County,42,78,1798
+17,171,58,000,SS,Other flows - Same State,56,103,2626
+17,171,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,171,59,005,DS,Other flows - South,-1,-1,-1
+17,173,96,000,IL,Shelby County Total Migration-US and Foreign,558,1081,24698
+17,173,97,000,IL,Shelby County Total Migration-US,558,1081,24698
+17,173,97,001,IL,Shelby County Total Migration-Same State,432,848,17636
+17,173,97,003,IL,Shelby County Total Migration-Different State,126,233,7062
+17,173,17,173,IL,Shelby County Non-migrants,8087,17374,536359
+17,173,17,029,IL,Coles County,80,160,2444
+17,173,17,021,IL,Christian County,68,147,3346
+17,173,17,049,IL,Effingham County,57,99,2479
+17,173,17,115,IL,Macon County,55,103,3139
+17,173,17,139,IL,Moultrie County,31,77,1277
+17,173,17,051,IL,Fayette County,26,58,1055
+17,173,58,000,SS,Other flows - Same State,115,204,3896
+17,173,59,000,DS,Other flows - Different State,126,233,7062
+17,173,59,003,DS,Other flows - Midwest,48,91,2839
+17,173,59,005,DS,Other flows - South,58,107,3237
+17,173,59,007,DS,Other flows - West,20,35,986
+17,175,96,000,IL,Stark County Total Migration-US and Foreign,118,246,6540
+17,175,97,000,IL,Stark County Total Migration-US,118,246,6540
+17,175,97,001,IL,Stark County Total Migration-Same State,118,246,6540
+17,175,17,175,IL,Stark County Non-migrants,2045,4479,128475
+17,175,17,143,IL,Peoria County,41,99,2849
+17,175,17,073,IL,Henry County,36,72,2143
+17,175,58,000,SS,Other flows - Same State,41,75,1547
+17,175,59,003,DS,Other flows - Midwest,-1,-1,-1
+17,175,59,005,DS,Other flows - South,-1,-1,-1
+17,175,59,007,DS,Other flows - West,-1,-1,-1
+17,177,96,000,IL,Stephenson County Total Migration-US and Foreign,925,1671,41461
+17,177,97,000,IL,Stephenson County Total Migration-US,925,1671,41461
+17,177,97,001,IL,Stephenson County Total Migration-Same State,489,894,21149
+17,177,97,003,IL,Stephenson County Total Migration-Different State,436,777,20312
+17,177,17,177,IL,Stephenson County Non-migrants,17579,36037,1066976
+17,177,17,201,IL,Winnebago County,194,362,8274
+17,177,17,141,IL,Ogle County,63,105,2645
+17,177,55,045,WI,Green County,45,71,1663
+17,177,17,085,IL,Jo Daviess County,40,65,1888
+17,177,17,015,IL,Carroll County,38,79,2404
+17,177,17,031,IL,Cook County,37,68,1195
+17,177,55,025,WI,Dane County,24,41,870
+17,177,58,000,SS,Other flows - Same State,117,215,4743
+17,177,59,000,DS,Other flows - Different State,367,665,17779
+17,177,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,177,59,003,DS,Other flows - Midwest,183,326,8111
+17,177,59,005,DS,Other flows - South,127,237,5507
+17,177,59,007,DS,Other flows - West,57,102,4161
+17,177,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,179,96,000,IL,Tazewell County Total Migration-US and Foreign,3225,6067,222706
+17,179,97,000,IL,Tazewell County Total Migration-US,3225,6067,222706
+17,179,97,001,IL,Tazewell County Total Migration-Same State,2042,3691,129686
+17,179,97,003,IL,Tazewell County Total Migration-Different State,1183,2376,93019
+17,179,17,179,IL,Tazewell County Non-migrants,50474,108974,3952457
+17,179,17,143,IL,Peoria County,1019,1787,73519
+17,179,17,203,IL,Woodford County,264,563,16868
+17,179,17,113,IL,McLean County,162,273,7831
+17,179,17,125,IL,Mason County,83,160,3678
+17,179,17,057,IL,Fulton County,55,96,2211
+17,179,17,031,IL,Cook County,48,62,3784
+17,179,04,013,AZ,Maricopa County,36,62,2249
+17,179,17,167,IL,Sangamon County,33,68,1886
+17,179,12,071,FL,Lee County,29,73,4171
+17,179,17,107,IL,Logan County,28,45,1159
+17,179,17,019,IL,Champaign County,26,43,1468
+17,179,17,095,IL,Knox County,20,30,825
+17,179,58,000,SS,Other flows - Same State,304,564,16458
+17,179,59,000,DS,Other flows - Different State,1118,2241,86599
+17,179,59,001,DS,Other flows - Northeast,36,56,2054
+17,179,59,003,DS,Other flows - Midwest,343,699,22662
+17,179,59,005,DS,Other flows - South,571,1187,50220
+17,179,59,007,DS,Other flows - West,168,299,11663
+17,179,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,181,96,000,IL,Union County Total Migration-US and Foreign,344,692,17841
+17,181,97,000,IL,Union County Total Migration-US,344,692,17841
+17,181,97,001,IL,Union County Total Migration-Same State,195,409,8901
+17,181,97,003,IL,Union County Total Migration-Different State,149,283,8940
+17,181,17,181,IL,Union County Non-migrants,5998,12769,351058
+17,181,17,077,IL,Jackson County,61,149,2692
+17,181,17,199,IL,Williamson County,43,88,2472
+17,181,29,031,MO,Cape Girardeau County,35,65,2297
+17,181,58,000,SS,Other flows - Same State,91,172,3738
+17,181,59,000,DS,Other flows - Different State,114,218,6644
+17,181,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,181,59,003,DS,Other flows - Midwest,38,81,2128
+17,181,59,005,DS,Other flows - South,55,101,3756
+17,181,59,007,DS,Other flows - West,21,36,759
+17,181,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,183,96,000,IL,Vermilion County Total Migration-US and Foreign,1346,2656,67496
+17,183,97,000,IL,Vermilion County Total Migration-US,1346,2656,67496
+17,183,97,001,IL,Vermilion County Total Migration-Same State,606,1145,25802
+17,183,97,003,IL,Vermilion County Total Migration-Different State,740,1511,41694
+17,183,17,183,IL,Vermilion County Non-migrants,26119,55205,1456379
+17,183,17,019,IL,Champaign County,249,454,12008
+17,183,17,031,IL,Cook County,97,205,3033
+17,183,18,045,IN,Fountain County,52,97,2614
+17,183,18,165,IN,Vermillion County,50,108,2977
+17,183,17,075,IL,Iroquois County,33,64,1130
+17,183,18,171,IN,Warren County,29,59,2049
+17,183,18,097,IN,Marion County,27,55,626
+17,183,17,113,IL,McLean County,22,30,889
+17,183,18,157,IN,Tippecanoe County,21,43,990
+17,183,18,167,IN,Vigo County,21,32,902
+17,183,17,053,IL,Ford County,20,35,617
+17,183,58,000,SS,Other flows - Same State,185,357,8125
+17,183,59,000,DS,Other flows - Different State,540,1117,31537
+17,183,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,183,59,003,DS,Other flows - Midwest,200,390,10673
+17,183,59,005,DS,Other flows - South,269,578,15998
+17,183,59,007,DS,Other flows - West,71,149,4865
+17,183,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,185,96,000,IL,Wabash County Total Migration-US and Foreign,257,477,10169
+17,185,97,000,IL,Wabash County Total Migration-US,257,477,10169
+17,185,97,001,IL,Wabash County Total Migration-Same State,92,159,3242
+17,185,97,003,IL,Wabash County Total Migration-Different State,165,318,6926
+17,185,17,185,IL,Wabash County Non-migrants,4003,9051,289997
+17,185,18,051,IN,Gibson County,58,123,2080
+17,185,18,163,IN,Vanderburgh County,28,46,1253
+17,185,17,047,IL,Edwards County,23,37,996
+17,185,58,000,SS,Other flows - Same State,69,122,2247
+17,185,59,000,DS,Other flows - Different State,79,149,3593
+17,185,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,185,59,003,DS,Other flows - Midwest,47,86,1574
+17,185,59,005,DS,Other flows - South,32,63,2020
+17,185,59,007,DS,Other flows - West,-1,-1,-1
+17,187,96,000,IL,Warren County Total Migration-US and Foreign,450,854,21153
+17,187,97,000,IL,Warren County Total Migration-US,450,854,21153
+17,187,97,001,IL,Warren County Total Migration-Same State,287,539,12559
+17,187,97,003,IL,Warren County Total Migration-Different State,163,315,8594
+17,187,17,187,IL,Warren County Non-migrants,6083,13146,364877
+17,187,17,095,IL,Knox County,94,175,3528
+17,187,17,131,IL,Mercer County,30,60,1446
+17,187,17,071,IL,Henderson County,26,49,1010
+17,187,17,161,IL,Rock Island County,24,58,993
+17,187,17,109,IL,McDonough County,23,44,1396
+17,187,58,000,SS,Other flows - Same State,90,153,4187
+17,187,59,000,DS,Other flows - Different State,163,315,8594
+17,187,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,187,59,003,DS,Other flows - Midwest,96,182,5535
+17,187,59,005,DS,Other flows - South,44,72,2200
+17,187,59,007,DS,Other flows - West,23,61,859
+17,187,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,189,96,000,IL,Washington County Total Migration-US and Foreign,304,571,14236
+17,189,97,000,IL,Washington County Total Migration-US,304,571,14236
+17,189,97,001,IL,Washington County Total Migration-Same State,235,414,10463
+17,189,97,003,IL,Washington County Total Migration-Different State,69,157,3773
+17,189,17,189,IL,Washington County Non-migrants,5467,11703,407548
+17,189,17,163,IL,St. Clair County,45,76,2098
+17,189,17,121,IL,Marion County,40,74,1512
+17,189,17,027,IL,Clinton County,34,60,1522
+17,189,17,081,IL,Jefferson County,24,38,1320
+17,189,17,145,IL,Perry County,21,40,884
+17,189,58,000,SS,Other flows - Same State,71,126,3126
+17,189,59,000,DS,Other flows - Different State,69,157,3773
+17,189,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,189,59,003,DS,Other flows - Midwest,33,64,1407
+17,189,59,005,DS,Other flows - South,36,93,2366
+17,189,59,007,DS,Other flows - West,-1,-1,-1
+17,189,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,191,96,000,IL,Wayne County Total Migration-US and Foreign,287,578,11560
+17,191,97,000,IL,Wayne County Total Migration-US,287,578,11560
+17,191,97,001,IL,Wayne County Total Migration-Same State,191,382,7092
+17,191,97,003,IL,Wayne County Total Migration-Different State,96,196,4468
+17,191,17,191,IL,Wayne County Non-migrants,5827,13218,324945
+17,191,17,081,IL,Jefferson County,32,69,1199
+17,191,17,025,IL,Clay County,26,56,1057
+17,191,58,000,SS,Other flows - Same State,133,257,4836
+17,191,59,000,DS,Other flows - Different State,96,196,4468
+17,191,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,191,59,003,DS,Other flows - Midwest,49,99,2028
+17,191,59,005,DS,Other flows - South,47,97,2441
+17,191,59,007,DS,Other flows - West,-1,-1,-1
+17,193,96,000,IL,White County Total Migration-US and Foreign,270,574,12320
+17,193,97,000,IL,White County Total Migration-US,270,574,12320
+17,193,97,001,IL,White County Total Migration-Same State,145,332,6312
+17,193,97,003,IL,White County Total Migration-Different State,125,242,6007
+17,193,17,193,IL,White County Non-migrants,4868,10588,305935
+17,193,18,163,IN,Vanderburgh County,27,46,1315
+17,193,17,047,IL,Edwards County,24,40,1173
+17,193,58,000,SS,Other flows - Same State,121,292,5140
+17,193,59,000,DS,Other flows - Different State,98,196,4692
+17,193,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,193,59,003,DS,Other flows - Midwest,48,86,2291
+17,193,59,005,DS,Other flows - South,50,110,2401
+17,193,59,007,DS,Other flows - West,-1,-1,-1
+17,195,96,000,IL,Whiteside County Total Migration-US and Foreign,1235,2159,58940
+17,195,97,000,IL,Whiteside County Total Migration-US,1235,2159,58940
+17,195,97,001,IL,Whiteside County Total Migration-Same State,642,1166,28288
+17,195,97,003,IL,Whiteside County Total Migration-Different State,593,993,30652
+17,195,17,195,IL,Whiteside County Non-migrants,22116,45872,1374043
+17,195,17,103,IL,Lee County,193,366,7298
+17,195,19,045,IA,Clinton County,118,198,5498
+17,195,17,161,IL,Rock Island County,76,123,3946
+17,195,17,015,IL,Carroll County,52,105,2454
+17,195,19,163,IA,Scott County,52,84,3132
+17,195,17,141,IL,Ogle County,51,91,2206
+17,195,17,073,IL,Henry County,34,76,1697
+17,195,17,011,IL,Bureau County,27,59,1023
+17,195,17,031,IL,Cook County,25,42,886
+17,195,17,043,IL,DuPage County,20,29,938
+17,195,17,201,IL,Winnebago County,20,38,795
+17,195,58,000,SS,Other flows - Same State,144,237,7046
+17,195,59,000,DS,Other flows - Different State,423,711,22022
+17,195,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,195,59,003,DS,Other flows - Midwest,170,270,9541
+17,195,59,005,DS,Other flows - South,169,294,8356
+17,195,59,007,DS,Other flows - West,84,147,4125
+17,195,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,197,96,000,IL,Will County Total Migration-US and Foreign,18619,35402,1444492
+17,197,97,000,IL,Will County Total Migration-US,18592,35349,1443033
+17,197,97,001,IL,Will County Total Migration-Same State,11604,21509,779979
+17,197,97,003,IL,Will County Total Migration-Different State,6988,13840,663054
+17,197,98,000,IL,Will County Total Migration-Foreign,27,53,1458
+17,197,17,197,IL,Will County Non-migrants,255269,587333,23898880
+17,197,17,031,IL,Cook County,5073,8837,313156
+17,197,17,043,IL,DuPage County,2511,4608,196721
+17,197,17,093,IL,Kendall County,1049,2382,81141
+17,197,17,063,IL,Grundy County,858,1681,55080
+17,197,18,089,IN,Lake County,666,1368,52327
+17,197,17,089,IL,Kane County,532,1041,37995
+17,197,17,091,IL,Kankakee County,392,762,23039
+17,197,04,013,AZ,Maricopa County,385,790,37403
+17,197,17,099,IL,LaSalle County,162,327,11113
+17,197,17,097,IL,Lake County,160,294,12210
+17,197,12,071,FL,Lee County,116,214,24090
+17,197,32,003,NV,Clark County,112,223,9749
+17,197,18,127,IN,Porter County,101,260,9873
+17,197,17,111,IL,McHenry County,95,195,7732
+17,197,17,037,IL,DeKalb County,93,166,4177
+17,197,48,201,TX,Harris County,91,198,7897
+17,197,06,037,CA,Los Angeles County,83,120,5717
+17,197,17,113,IL,McLean County,72,121,3906
+17,197,17,105,IL,Livingston County,70,139,3928
+17,197,12,057,FL,Hillsborough County,67,148,6584
+17,197,12,021,FL,Collier County,64,146,30267
+17,197,48,085,TX,Collin County,64,174,9235
+17,197,48,439,TX,Tarrant County,61,126,6108
+17,197,12,103,FL,Pinellas County,58,102,5893
+17,197,17,201,IL,Winnebago County,58,114,2035
+17,197,12,095,FL,Orange County,56,108,4665
+17,197,55,079,WI,Milwaukee County,56,74,3137
+17,197,06,073,CA,San Diego County,55,88,3654
+17,197,48,113,TX,Dallas County,55,96,2813
+17,197,48,453,TX,Travis County,51,88,5112
+17,197,48,029,TX,Bexar County,49,106,2567
+17,197,48,121,TX,Denton County,49,113,4575
+17,197,17,019,IL,Champaign County,46,85,1453
+17,197,18,057,IN,Hamilton County,46,98,5876
+17,197,04,021,AZ,Pinal County,44,97,3622
+17,197,55,025,WI,Dane County,44,67,2789
+17,197,06,059,CA,Orange County,42,66,3423
+17,197,12,081,FL,Manatee County,42,97,4977
+17,197,12,115,FL,Sarasota County,42,72,5127
+17,197,18,097,IN,Marion County,41,72,2772
+17,197,53,033,WA,King County,41,61,3095
+17,197,26,125,MI,Oakland County,39,83,5135
+17,197,47,037,TN,Davidson County,37,57,4001
+17,197,08,031,CO,Denver County,36,39,1753
+17,197,12,101,FL,Pasco County,36,71,2702
+17,197,12,015,FL,Charlotte County,35,62,3365
+17,197,17,143,IL,Peoria County,34,67,2433
+17,197,12,105,FL,Polk County,33,66,1754
+17,197,13,121,GA,Fulton County,33,75,3094
+17,197,26,081,MI,Kent County,32,49,2172
+17,197,04,019,AZ,Pima County,31,57,3510
+17,197,12,011,FL,Broward County,31,59,4898
+17,197,18,091,IN,LaPorte County,31,71,2651
+17,197,37,119,NC,Mecklenburg County,31,60,2498
+17,197,12,083,FL,Marion County,30,50,2314
+17,197,27,053,MN,Hennepin County,30,50,2454
+17,197,47,125,TN,Montgomery County,30,54,1586
+17,197,12,099,FL,Palm Beach County,29,55,2762
+17,197,17,167,IL,Sangamon County,29,45,1019
+17,197,18,141,IN,St. Joseph County,29,44,2257
+17,197,26,021,MI,Berrien County,29,61,2793
+17,197,47,187,TN,Williamson County,29,101,6723
+17,197,55,133,WI,Waukesha County,28,57,3392
+17,197,13,135,GA,Gwinnett County,27,72,1863
+17,197,17,075,IL,Iroquois County,27,44,1331
+17,197,29,183,MO,St. Charles County,27,46,2496
+17,197,48,157,TX,Fort Bend County,27,85,2505
+17,197,55,105,WI,Rock County,27,54,2029
+17,197,57,005,FR,Foreign - APO/FPO ZIPs,27,53,1458
+17,197,47,093,TN,Knox County,26,59,2311
+17,197,08,041,CO,El Paso County,25,47,1091
+17,197,29,189,MO,St. Louis County,25,55,2873
+17,197,47,149,TN,Rutherford County,25,66,1277
+17,197,06,065,CA,Riverside County,24,61,1558
+17,197,12,009,FL,Brevard County,24,38,2259
+17,197,37,183,NC,Wake County,24,52,2111
+17,197,48,339,TX,Montgomery County,24,49,4025
+17,197,08,005,CO,Arapahoe County,23,33,972
+17,197,12,086,FL,Miami-Dade County,23,34,2420
+17,197,18,157,IN,Tippecanoe County,23,41,1543
+17,197,55,059,WI,Kenosha County,23,34,1915
+17,197,06,071,CA,San Bernardino County,22,38,1005
+17,197,19,163,IA,Scott County,22,43,1397
+17,197,41,051,OR,Multnomah County,22,27,1372
+17,197,12,031,FL,Duval County,21,36,1319
+17,197,21,111,KY,Jefferson County,21,35,1956
+17,197,26,159,MI,Van Buren County,21,36,3737
+17,197,13,067,GA,Cobb County,20,35,1013
+17,197,47,035,TN,Cumberland County,20,34,2277
+17,197,47,157,TN,Shelby County,20,50,1605
+17,197,58,000,SS,Other flows - Same State,343,601,21509
+17,197,59,000,DS,Other flows - Different State,3182,6294,272987
+17,197,59,001,DS,Other flows - Northeast,244,438,21688
+17,197,59,003,DS,Other flows - Midwest,1057,2040,85810
+17,197,59,005,DS,Other flows - South,1408,2894,127083
+17,197,59,007,DS,Other flows - West,473,922,38406
+17,197,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,199,96,000,IL,Williamson County Total Migration-US and Foreign,1591,3085,83391
+17,199,97,000,IL,Williamson County Total Migration-US,1591,3085,83391
+17,199,97,001,IL,Williamson County Total Migration-Same State,950,1831,40552
+17,199,97,003,IL,Williamson County Total Migration-Different State,641,1254,42839
+17,199,17,199,IL,Williamson County Non-migrants,23526,50111,1567867
+17,199,17,077,IL,Jackson County,257,492,11922
+17,199,17,055,IL,Franklin County,227,428,7646
+17,199,17,087,IL,Johnson County,72,149,3454
+17,199,17,165,IL,Saline County,55,127,2268
+17,199,17,081,IL,Jefferson County,41,65,1198
+17,199,17,145,IL,Perry County,30,54,1538
+17,199,17,163,IL,St. Clair County,24,53,1400
+17,199,17,181,IL,Union County,24,45,1306
+17,199,29,189,MO,St. Louis County,24,37,1409
+17,199,18,163,IN,Vanderburgh County,23,40,845
+17,199,58,000,SS,Other flows - Same State,220,418,9819
+17,199,59,000,DS,Other flows - Different State,594,1177,40586
+17,199,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,199,59,003,DS,Other flows - Midwest,169,319,9151
+17,199,59,005,DS,Other flows - South,351,716,25655
+17,199,59,007,DS,Other flows - West,74,142,5779
+17,199,57,009,FR,Foreign - Other flows,-1,-1,-1
+17,201,96,000,IL,Winnebago County Total Migration-US and Foreign,5909,11198,359144
+17,201,97,000,IL,Winnebago County Total Migration-US,5889,11165,358391
+17,201,97,001,IL,Winnebago County Total Migration-Same State,2350,4419,126304
+17,201,97,003,IL,Winnebago County Total Migration-Different State,3539,6746,232086
+17,201,98,000,IL,Winnebago County Total Migration-Foreign,20,33,754
+17,201,17,201,IL,Winnebago County Non-migrants,107517,224988,6929208
+17,201,17,007,IL,Boone County,517,1080,39055
+17,201,17,031,IL,Cook County,487,872,21360
+17,201,55,105,WI,Rock County,393,665,25510
+17,201,17,141,IL,Ogle County,286,556,14527
+17,201,17,177,IL,Stephenson County,166,329,7822
+17,201,17,089,IL,Kane County,142,242,8083
+17,201,04,013,AZ,Maricopa County,140,274,7074
+17,201,55,025,WI,Dane County,124,198,8180
+17,201,17,111,IL,McHenry County,118,218,4822
+17,201,17,043,IL,DuPage County,111,199,7226
+17,201,17,037,IL,DeKalb County,100,176,3844
+17,201,55,079,WI,Milwaukee County,74,115,2665
+17,201,39,095,OH,Lucas County,72,175,3414
+17,201,17,097,IL,Lake County,66,118,3763
+17,201,12,071,FL,Lee County,51,86,9220
+17,201,55,127,WI,Walworth County,46,85,3406
+17,201,17,197,IL,Will County,43,97,1690
+17,201,26,163,MI,Wayne County,41,113,1186
+17,201,32,003,NV,Clark County,38,71,1248
+17,201,17,103,IL,Lee County,34,57,1632
+17,201,48,201,TX,Harris County,31,64,1754
+17,201,55,133,WI,Waukesha County,31,52,2187
+17,201,06,037,CA,Los Angeles County,30,47,888
+17,201,27,053,MN,Hennepin County,27,46,1209
+17,201,48,439,TX,Tarrant County,27,67,1230
+17,201,04,019,AZ,Pima County,25,41,1766
+17,201,18,097,IN,Marion County,25,51,1075
+17,201,17,099,IL,LaSalle County,24,40,1365
+17,201,12,081,FL,Manatee County,23,47,1898
+17,201,04,021,AZ,Pinal County,22,38,2599
+17,201,17,113,IL,McLean County,22,29,618
+17,201,18,089,IN,Lake County,22,44,931
+17,201,26,099,MI,Macomb County,22,50,1059
+17,201,48,113,TX,Dallas County,22,43,707
+17,201,55,045,WI,Green County,22,45,968
+17,201,12,057,FL,Hillsborough County,21,37,709
+17,201,17,019,IL,Champaign County,21,30,1002
+17,201,17,167,IL,Sangamon County,21,26,405
+17,201,17,195,IL,Whiteside County,21,49,1306
+17,201,19,113,IA,Linn County,21,50,1019
+17,201,26,115,MI,Monroe County,21,39,931
+17,201,08,041,CO,El Paso County,20,31,940
+17,201,26,125,MI,Oakland County,20,30,1120
+17,201,58,000,SS,Other flows - Same State,171,301,7783
+17,201,59,000,DS,Other flows - Different State,2128,4144,145035
+17,201,59,001,DS,Other flows - Northeast,116,192,8110
+17,201,59,003,DS,Other flows - Midwest,622,1143,34516
+17,201,59,005,DS,Other flows - South,1091,2302,84665
+17,201,59,007,DS,Other flows - West,299,507,17745
+17,201,57,009,FR,Foreign - Other flows,20,33,754
+17,203,96,000,IL,Woodford County Total Migration-US and Foreign,1018,2038,71094
+17,203,97,000,IL,Woodford County Total Migration-US,1018,2038,71094
+17,203,97,001,IL,Woodford County Total Migration-Same State,731,1403,41753
+17,203,97,003,IL,Woodford County Total Migration-Different State,287,635,29341
+17,203,17,203,IL,Woodford County Non-migrants,14063,33966,1368975
+17,203,17,179,IL,Tazewell County,248,483,14255
+17,203,17,143,IL,Peoria County,187,348,11109
+17,203,17,113,IL,McLean County,107,190,5432
+17,203,17,123,IL,Marshall County,41,76,1838
+17,203,58,000,SS,Other flows - Same State,148,306,9120
+17,203,59,000,DS,Other flows - Different State,287,635,29341
+17,203,59,001,DS,Other flows - Northeast,-1,-1,-1
+17,203,59,003,DS,Other flows - Midwest,92,196,7225
+17,203,59,005,DS,Other flows - South,129,315,15038
+17,203,59,007,DS,Other flows - West,66,124,7078
+17,203,57,009,FR,Foreign - Other flows,-1,-1,-1

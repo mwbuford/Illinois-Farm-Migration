@@ -1,0 +1,16 @@
+county,county_type,workers_2012,workers_2022,change,pct_change,net_households_per_year,net_pct_of_outflow
+Henry County,metro,1412,694,-718,-50.8,-82.0,-7.0
+Madison County,metro,1328,770,-558,-42.0,-409.0,-7.2
+Kankakee County,metro,1450,899,-551,-38.0,-307.0,-13.6
+DeKalb County,metro,1653,1106,-547,-33.1,-464.0,-13.4
+Will County,metro,1104,644,-460,-41.7,-703.0,-3.8
+Bureau County,nonmetro,1652,1198,-454,-27.5,-30.0,-3.9
+Pike County,nonmetro,992,618,-374,-37.7,-34.0,-12.7
+Moultrie County,nonmetro,638,277,-361,-56.6,-26.0,-6.9
+Lake County,metro,795,467,-328,-41.3,-2336.0,-12.6
+Wayne County,nonmetro,844,523,-321,-38.0,-46.0,-14.8
+Kane County,metro,1340,1022,-318,-23.7,-615.0,-4.2
+Champaign County,metro,1207,899,-308,-25.5,-1428.0,-23.6
+Union County,nonmetro,675,371,-304,-45.0,-44.0,-14.0
+Fayette County,nonmetro,848,549,-299,-35.3,-33.0,-8.0
+LaSalle County,nonmetro,1295,1004,-291,-22.5,-220.0,-8.7

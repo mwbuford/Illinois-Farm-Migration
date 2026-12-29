@@ -1,0 +1,9 @@
+farm_migration.db
+data/processed/
+figures/*
+!figures/fig08_flow_job_loss.png
+!figures/fig11_dest_shares_classification_compare.png
+!figures/fig15_h2a_change.png
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store

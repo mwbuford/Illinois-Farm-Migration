@@ -1,0 +1,10 @@
+# Only the notebooks and scripts/extract_raw.py need these. The database, queries and tests use plain Python.
+pandas==2.1.4
+numpy
+geopandas==1.1.1
+shapely
+scipy==1.11.4
+matplotlib==3.8.0
+plotly==6.7.0
+nbformat
+jupyter
